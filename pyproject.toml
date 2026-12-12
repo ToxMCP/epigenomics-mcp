@@ -71,7 +71,7 @@ Issues = "https://github.com/ToxMCP/epigenomics-mcp/issues"
 constraint-dependencies = [
     "anyio>=4.14.2",
     "cryptography>=50.0.0",
-    "pillow>=12.3.0,<13",
+    "pillow>=13.0.0,<14",
     "pyjwt>=2.15.0,<3",
     "urllib3>=2.8.0,<3",
 ]
