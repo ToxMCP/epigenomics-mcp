@@ -3,10 +3,10 @@
     "id": "epigenomics-mcp@0.3.0",
     "name": "epigenomics-mcp",
     "version": "0.3.0",
-    "size": 828924,
-    "unpackedSize": 4727246,
-    "shasum": "d7a9391617dd864518a0544b33cbcca906c1f74a",
-    "integrity": "sha512-T7/CNL0XcP9W4HWuiMiGkk48vY+DGTVdrOa8Ibp3rbpW3xvpgGzvpm59mCUjXhAyhHEajtn+wYwlKSI+oVkBFQ==",
+    "size": 820023,
+    "unpackedSize": 4728814,
+    "shasum": "572137eb354b7ad7662133e715fffd77e91b2490",
+    "integrity": "sha512-EnXwsqwFEtnsBJ7LpgFaaAJyq90Bwy+18tX1wAQRQp0VjXAxjK+ulAI6ZQ1zTjGo1oZ3cywLep57NxISkEgD3g==",
     "filename": "epigenomics-mcp-0.3.0.tgz",
     "files": [
       {
@@ -3166,7 +3166,7 @@
       },
       {
         "path": "uv.lock",
-        "size": 534324,
+        "size": 535892,
         "mode": 420
       },
       {
