@@ -22,7 +22,8 @@ export function catalogFingerprint(catalog) {
 
 export function applicationResults(report) {
   const results = structuredClone(report.results);
-  if (report.clientSDK === "2.2.0") {
+  assert.match(report.clientSDK, /^[12][.][0-9]+[.][0-9]+$/, "Unsupported client SDK");
+  if (report.clientSDK.startsWith("2.")) {
     assert.equal(report.protocol, "2026-07-28");
     for (const [label, result] of Object.entries(results)) {
       assert.deepEqual(result._meta, { "io.modelcontextprotocol/serverInfo": report.serverInfo }, label);

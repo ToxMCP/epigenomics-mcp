@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { zodToJsonSchema } from "zod-to-json-schema";
+import { draft7 } from "../../src/contracts/draft7.js";
 import {
   BaseEnvelopeSchema,
   ReviewFlagSchema,
@@ -181,25 +181,12 @@ describe("BaseEnvelopeSchema", () => {
   });
 
   it("exports a valid JSON Schema with additionalProperties false", () => {
-    const jsonSchema = zodToJsonSchema(BaseEnvelopeSchema, {
-      name: "BaseEnvelope",
-      $refStrategy: "none",
-    });
+    const baseEnvelope = draft7(BaseEnvelopeSchema, "inline");
+    expect(baseEnvelope.$schema).toBe("http://json-schema.org/draft-07/schema#");
 
-    expect(jsonSchema).toBeDefined();
-    expect(jsonSchema).toHaveProperty("$schema");
-    expect(jsonSchema).toHaveProperty("definitions");
-
-    const definitions = (jsonSchema as Record<string, unknown>)
-      .definitions as Record<string, unknown> | undefined;
-    expect(definitions).toBeDefined();
-
-    const baseEnvelope = definitions?.BaseEnvelope as
-      | Record<string, unknown>
-      | undefined;
-    expect(baseEnvelope).toBeDefined();
-
-    const properties = baseEnvelope?.properties as
+    expect(baseEnvelope.required).toContain("objectId");
+    expect(baseEnvelope.required).not.toContain("objectVersion");
+    const properties = baseEnvelope.properties as
       | Record<string, unknown>
       | undefined;
     expect(properties).toBeDefined();
@@ -217,7 +204,7 @@ describe("BaseEnvelopeSchema", () => {
     expect(properties).toHaveProperty("errors");
     expect(properties).toHaveProperty("extensions");
 
-    expect(baseEnvelope?.additionalProperties).toBe(false);
+    expect(baseEnvelope.additionalProperties).toBe(false);
   });
 });
 

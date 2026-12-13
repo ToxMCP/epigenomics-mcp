@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { utcTimestamp, uuidString } from "../contracts/formats.js";
 import {
   RegionToGeneMappingSchema,
   type RegionToGeneMapping,
@@ -98,10 +99,10 @@ export const MappingCountSummarySchema = z
       .nonnegative()
       .describe("Features mapped to more than one gene"),
     byMethod: z
-      .record(MappingTypeSchema, z.number().int().nonnegative())
+      .partialRecord(MappingTypeSchema, z.number().int().nonnegative())
       .describe("Count of features per mapping method"),
     byConfidence: z
-      .record(MappingConfidenceSchema, z.number().int().nonnegative())
+      .partialRecord(MappingConfidenceSchema, z.number().int().nonnegative())
       .describe("Count of features per confidence level"),
   })
   .strict();
@@ -147,9 +148,9 @@ export const MappingSummaryReportSchema = z
   .object({
     schemaName: z.literal("EpigenomicsMappingReport").describe("Normative schema name"),
     schemaVersion: z.string().min(1).describe("Semver-compatible schema version"),
-    reportId: z.string().uuid().describe("Globally unique report identifier"),
+    reportId: uuidString().describe("Globally unique report identifier"),
     datasetId: z.string().min(1).describe("Dataset identifier"),
-    generatedAt: z.string().datetime().describe("ISO-8601 generation timestamp"),
+    generatedAt: utcTimestamp().describe("ISO-8601 generation timestamp"),
     annotationRelease: z.string().min(1).describe("Annotation release used for mapping"),
     genomeBuild: GenomeBuildSchema.describe("Genome build for the annotation"),
     entries: z
