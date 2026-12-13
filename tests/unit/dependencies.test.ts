@@ -10,9 +10,9 @@ describe("dependency configuration", () => {
       devDependencies: Record<string, string>;
     };
 
-    expect(pkg.dependencies["@modelcontextprotocol/server"]).toBe("2.3.0");
-    expect(pkg.dependencies["@modelcontextprotocol/node"]).toBe("2.1.1");
-    expect(pkg.dependencies["@modelcontextprotocol/client"]).toBe("2.3.0");
+    expect(pkg.dependencies["@modelcontextprotocol/server"]).toBe("2.4.0");
+    expect(pkg.dependencies["@modelcontextprotocol/node"]).toBe("2.1.2");
+    expect(pkg.dependencies["@modelcontextprotocol/client"]).toBe("2.4.0");
     expect(pkg.dependencies["@modelcontextprotocol/sdk"]).toBeUndefined();
     expect(pkg.dependencies.zod).toMatch(/^4[.]/);
     expect(pkg.dependencies["zod-to-json-schema"]).toBeUndefined();

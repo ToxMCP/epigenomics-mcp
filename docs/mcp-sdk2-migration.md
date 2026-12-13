@@ -1,7 +1,7 @@
 # Stable MCP SDK2 migration candidate
 
-The v0.3.0 candidate uses TypeScript MCP server/client SDK 2.3.0 and the Node
-adapter 2.1.1. The published release remains v0.2.2. Node.js 22+ remains the
+The v0.3.0 candidate uses TypeScript MCP server/client SDK 2.4.0 and the Node
+adapter 2.1.2. The published release remains v0.2.2. Node.js 22+ remains the
 supported runtime; the separate Python governance package remains dependency
 free by default and supports Python 3.11+.
 
@@ -21,6 +21,10 @@ Draft 7 conversion. Both sides of the tool catalog describe the values the
 validator accepts, so fields with defaults remain optional. Reused schemas
 point to their first occurrence in the catalog and stay inline in file exports.
 The six checked-in schemas, catalog digest and benchmark goldens are unchanged.
+
+The Node adapter accepts the current 2.x HTTP server dependency directly.
+This lets a clean install of the npm tarball resolve the same patched version
+as the checkout without relying on a root-only npm override.
 
 Nested configuration defaults are parsed with `prefault`. The contracts retain
 minute-precision UTC timestamps, UUID-shaped identifiers and sparse mapping

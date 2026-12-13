@@ -21,7 +21,7 @@ function modern(clientSDK: string) {
 }
 
 describe("SDK compatibility reports", () => {
-  it.each(["2.2.0", "2.3.0"])("checks the modern envelope for SDK %s", (version) => {
+  it.each(["2.2.0", "2.3.0", "2.4.0"])("checks the modern envelope for SDK %s", (version) => {
     const report = modern(version);
     expect(applicationResults(report)).toEqual({ [resource]: { contents: [] } });
     report.results[resource].cacheScope = "public";
