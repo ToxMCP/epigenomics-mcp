@@ -9,10 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.3.0] - Unreleased
 
-- Migrate the active TypeScript server to stable MCP SDK 2.2.0 with modern
+- Migrate the active TypeScript server to stable MCP SDK 2.3.0 with modern
   2026-07-28 stdio/HTTP serving and private catalog cache hints.
-- Preserve released Zod 3 validation and Draft 7 tool schemas through a public
-  Standard Schema adapter; retain scientific algorithms and benchmark goldens.
+- Share Zod 4.6.7 with the SDK and use native Draft 7 conversion. Preserve
+  the tool catalog, exported schemas and benchmark expectations. Validation
+  now rejects unsafe integers and non-finite numbers.
 - Retain SDK1 stdio, older HTTP revisions, stateless JSON responses and existing
   authentication, Host/Origin, body, rate and filesystem access guards.
 - Add actual SDK1/SDK2 client parity checks against installed npm packages and

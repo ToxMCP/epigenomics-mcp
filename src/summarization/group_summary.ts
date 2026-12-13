@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { utcTimestamp, uuidString } from "../contracts/formats.js";
 import { randomUUID } from "node:crypto";
 import type { EpigenomicsFeatureResponsePacket } from "../contracts/packets.js";
 
@@ -48,10 +49,10 @@ export const GroupSummaryPacketSchema = z
   .object({
     schemaVersion: z.literal("0.1.0"),
     schemaName: z.literal("GroupSummaryPacket"),
-    packetId: z.string().uuid(),
+    packetId: uuidString(),
     sourcePacketRef: z.string().min(1).describe("Source response packet ID"),
     summaries: z.array(FeatureGroupSummarySchema).min(1),
-    generatedAt: z.string().datetime(),
+    generatedAt: utcTimestamp(),
   })
   .strict();
 

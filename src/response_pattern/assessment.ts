@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { nullableFinite } from "../contracts/formats.js";
 import type { EpigenomicsFeatureResponsePacket } from "../contracts/packets.js";
 import { DesignValidationResultSchema, validateDesign } from "../validators/design.js";
 
@@ -79,10 +80,7 @@ export const NumericDoseSummarySchema = z
       .max(1)
       .nullable()
       .describe("Missing fraction, or null when no samples are assigned"),
-    mean: z
-      .number()
-      .finite()
-      .nullable()
+    mean: nullableFinite()
       .describe("Arithmetic mean of observed values, or null when none are observed"),
     sampleSd: z
       .number()
@@ -90,10 +88,7 @@ export const NumericDoseSummarySchema = z
       .nonnegative()
       .nullable()
       .describe("Sample standard deviation, or null when fewer than two values are observed"),
-    controlDifference: z
-      .number()
-      .finite()
-      .nullable()
+    controlDifference: nullableFinite()
       .describe("Mean minus the zero-dose mean, or null when either mean is unavailable"),
   })
   .strict();

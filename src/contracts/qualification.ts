@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { utcTimestamp, uuidString } from "./formats.js";
 
 /**
  * Qualification status for downstream Bioactivity-PoD use.
@@ -232,7 +233,7 @@ export const DatasetQualificationSummarySchema = z
   .object({
     schemaName: z.literal("DatasetQualificationSummary"),
     schemaVersion: z.literal("0.1.0"),
-    summaryId: z.string().uuid().describe("Immutable deterministic summary identifier"),
+    summaryId: uuidString().describe("Immutable deterministic summary identifier"),
     datasetId: z.string().min(1).describe("Source dataset identifier"),
     totalFeatures: z.number().int().nonnegative(),
     acceptedForPodCount: z.number().int().nonnegative(),
@@ -249,7 +250,7 @@ export const DatasetQualificationSummarySchema = z
     humanReviewRequired: z
       .boolean()
       .describe("Whether any feature mandates human review"),
-    generatedAt: z.string().datetime(),
+    generatedAt: utcTimestamp(),
   })
   .strict();
 
