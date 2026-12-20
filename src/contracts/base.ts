@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { utcTimestamp, uuidString } from "./formats.js";
 import { ProvenanceRecordSchema } from "./provenance.js";
 import { QualificationWarningSchema } from "./qualification.js";
 
@@ -26,7 +27,7 @@ export const ReviewFlagSchema = z
       .default("info")
       .describe("Flag severity"),
     reviewer: z.string().optional().describe("Reviewer identifier"),
-    flaggedAt: z.string().datetime().optional().describe("Flag timestamp"),
+    flaggedAt: utcTimestamp().optional().describe("Flag timestamp"),
   })
   .strict();
 
@@ -62,18 +63,14 @@ export const BaseEnvelopeSchema = z
       .string()
       .min(1)
       .describe("Semver-compatible schema version"),
-    objectId: z
-      .string()
-      .uuid()
+    objectId: uuidString()
       .describe("Globally unique object identifier"),
     objectVersion: z
       .string()
       .min(1)
       .default("1.0.0")
       .describe("Object revision version"),
-    createdAt: z
-      .string()
-      .datetime()
+    createdAt: utcTimestamp()
       .describe("ISO-8601 creation timestamp"),
     createdBy: z
       .string()

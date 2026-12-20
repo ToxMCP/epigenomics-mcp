@@ -11,6 +11,7 @@
  */
 
 import { z } from "zod";
+import { utcTimestamp, uuidString } from "../contracts/formats.js";
 import { GenomeBuildSchema } from "../contracts/coordinates.js";
 import { ConfidenceLevelSchema } from "../contracts/base.js";
 
@@ -73,11 +74,11 @@ export type NormalizedGene = z.infer<typeof NormalizedGeneSchema>;
 
 export const GeneNormalizationResponseSchema = z
   .object({
-    requestId: z.string().uuid().describe("Unique request identifier"),
+    requestId: uuidString().describe("Unique request identifier"),
     normalizedGenes: z.array(NormalizedGeneSchema).describe("Normalized gene results"),
     unmappedSymbols: z.array(z.string().min(1)).default([]).describe("Symbols that could not be mapped"),
     ontologyRelease: z.string().min(1).optional().describe("Annotation release used"),
-    timestamp: z.string().datetime().describe("ISO-8601 response timestamp"),
+    timestamp: utcTimestamp().describe("ISO-8601 response timestamp"),
   })
   .strict();
 
@@ -93,11 +94,11 @@ export type SpeciesValidationRequest = z.infer<typeof SpeciesValidationRequestSc
 
 export const SpeciesValidationResponseSchema = z
   .object({
-    requestId: z.string().uuid().describe("Unique request identifier"),
+    requestId: uuidString().describe("Unique request identifier"),
     valid: z.boolean().describe("Whether the species is recognized"),
     canonicalName: z.string().min(1).optional().describe("Canonical species name"),
     taxonId: z.string().min(1).optional().describe("NCBI taxonomy identifier"),
-    timestamp: z.string().datetime().describe("ISO-8601 response timestamp"),
+    timestamp: utcTimestamp().describe("ISO-8601 response timestamp"),
   })
   .strict();
 
@@ -123,7 +124,7 @@ export const ChromosomeValidationResponseSchema = z
     canonicalName: z.string().min(1).optional().describe("Canonical chromosome name"),
     length: z.number().int().nonnegative().optional().describe("Chromosome length in base pairs"),
     build: z.string().min(1).describe("Genome build"),
-    timestamp: z.string().datetime().describe("ISO-8601 response timestamp"),
+    timestamp: utcTimestamp().describe("ISO-8601 response timestamp"),
   })
   .strict();
 
@@ -173,11 +174,11 @@ export type RegionToGeneMapping = z.infer<typeof RegionToGeneMappingSchema>;
 
 export const RegionToGeneMappingResponseSchema = z
   .object({
-    requestId: z.string().uuid().describe("Unique request identifier"),
+    requestId: uuidString().describe("Unique request identifier"),
     mappings: z.array(RegionToGeneMappingSchema).describe("Region-to-gene mappings"),
     unmappedFeatureIds: z.array(z.string().min(1)).default([]).describe("Features that could not be mapped"),
     ontologyRelease: z.string().min(1).optional().describe("Annotation release used"),
-    timestamp: z.string().datetime().describe("ISO-8601 response timestamp"),
+    timestamp: utcTimestamp().describe("ISO-8601 response timestamp"),
   })
   .strict();
 
@@ -207,11 +208,11 @@ export type PathwayMembership = z.infer<typeof PathwayMembershipSchema>;
 
 export const PathwayMembershipResponseSchema = z
   .object({
-    requestId: z.string().uuid().describe("Unique request identifier"),
+    requestId: uuidString().describe("Unique request identifier"),
     pathways: z.array(PathwayMembershipSchema).describe("Matched pathways"),
     unmappedGeneIds: z.array(z.string().min(1)).default([]).describe("Gene IDs with no pathway membership"),
     ontologyRelease: z.string().min(1).optional().describe("Pathway ontology release used"),
-    timestamp: z.string().datetime().describe("ISO-8601 response timestamp"),
+    timestamp: utcTimestamp().describe("ISO-8601 response timestamp"),
   })
   .strict();
 
@@ -239,11 +240,11 @@ export type NormalizedCellType = z.infer<typeof NormalizedCellTypeSchema>;
 
 export const CellTypeNormalizationResponseSchema = z
   .object({
-    requestId: z.string().uuid().describe("Unique request identifier"),
+    requestId: uuidString().describe("Unique request identifier"),
     normalizedCellTypes: z.array(NormalizedCellTypeSchema).describe("Normalized cell type results"),
     unmappedLabels: z.array(z.string().min(1)).default([]).describe("Labels that could not be mapped"),
     ontologyRelease: z.string().min(1).optional().describe("Cell Ontology release used"),
-    timestamp: z.string().datetime().describe("ISO-8601 response timestamp"),
+    timestamp: utcTimestamp().describe("ISO-8601 response timestamp"),
   })
   .strict();
 
@@ -260,13 +261,13 @@ export type OntologyReleaseTraceRequest = z.infer<typeof OntologyReleaseTraceReq
 
 export const OntologyReleaseTraceResponseSchema = z
   .object({
-    requestId: z.string().uuid().describe("Unique request identifier"),
+    requestId: uuidString().describe("Unique request identifier"),
     ontologyName: z.string().min(1).describe("Ontology name"),
     releaseName: z.string().min(1).describe("Resolved release name"),
-    releaseDate: z.string().datetime().describe("Release date"),
+    releaseDate: utcTimestamp().describe("Release date"),
     sourceUrl: z.string().min(1).describe("Source URL for the release"),
     checksum: z.string().min(1).optional().describe("Release checksum or hash"),
-    timestamp: z.string().datetime().describe("ISO-8601 response timestamp"),
+    timestamp: utcTimestamp().describe("ISO-8601 response timestamp"),
   })
   .strict();
 
@@ -462,7 +463,7 @@ export interface AnnotationClientConfig {
 export class AnnotationClient {
   constructor(private readonly config: AnnotationClientConfig) {}
 
-  private async call<T extends z.ZodTypeAny>(path: string, body: unknown, schema: T): Promise<z.infer<T>> {
+  private async call<T extends z.ZodType>(path: string, body: unknown, schema: T): Promise<z.infer<T>> {
     const transports: AnnotationTransport[] = [
       this.config.transport,
       ...(this.config.fallbackTransport ? [this.config.fallbackTransport] : []),

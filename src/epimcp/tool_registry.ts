@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { utcTimestamp } from "../contracts/formats.js";
 import { readFileSync, realpathSync, statSync } from "node:fs";
 import { isAbsolute, relative, resolve } from "node:path";
 import type { McpServer, CallToolResult, ToolAnnotations } from "@modelcontextprotocol/server";
@@ -212,7 +213,7 @@ export const HealthResultSchema = z
   .object({
     status: z.literal("ok").describe("Current server health state"),
     version: z.string().describe("Epigenomics MCP package version"),
-    timestamp: z.string().datetime().describe("UTC health-check timestamp"),
+    timestamp: utcTimestamp().describe("UTC health-check timestamp"),
   })
   .strict();
 
@@ -712,7 +713,7 @@ export const GenerateQcReportResultSchema = z
   .object({
     reportId: z.string().describe("Generated QC report identifier"),
     datasetId: z.string(),
-    generatedAt: z.string().datetime(),
+    generatedAt: utcTimestamp(),
     profile: QcProfileSchema,
     warnings: z.array(QualificationWarningSchema),
     conclusion: z.string().describe("Human-readable QC conclusion"),
@@ -737,8 +738,8 @@ export interface ToolDefinition {
   name: string;
   title: string;
   description: string;
-  inputSchema: z.AnyZodObject;
-  outputSchema: z.ZodTypeAny;
+  inputSchema: z.ZodObject;
+  outputSchema: z.ZodType;
   annotations?: ToolAnnotations;
   handler: (
     args: Record<string, unknown>,

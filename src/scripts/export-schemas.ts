@@ -1,7 +1,7 @@
 import { writeFileSync, mkdirSync, cpSync, readdirSync, statSync } from "node:fs";
 import { resolve, join } from "node:path";
-import { zodToJsonSchema } from "zod-to-json-schema";
-import type { ZodTypeAny } from "zod";
+import type { ZodType } from "zod";
+import { draft7 } from "../contracts/draft7.js";
 import {
   EpigenomicsFeatureResponsePacketSchema,
   BioactivityPoDHandoffPacketSchema,
@@ -15,7 +15,7 @@ import { QualificationPolicySchema } from "../qualification/policy.js";
 
 export interface SchemaExportConfig {
   name: string;
-  schema: ZodTypeAny;
+  schema: ZodType;
   description: string;
   filename: string;
   id: string;
@@ -73,7 +73,7 @@ export const SCHEMA_EXPORT_CONFIGS: SchemaExportConfig[] = [
 ];
 
 /**
- * Convert zod-to-json-schema output from "definitions" to "$defs" and hoist
+ * Convert named schema output from "definitions" to "$defs" and hoist
  * the named definition to the root schema object.
  */
 export function transformSchema(
@@ -114,10 +114,8 @@ export function transformSchema(
 }
 
 export function exportSchema(config: SchemaExportConfig): Record<string, unknown> {
-  const raw = zodToJsonSchema(config.schema, {
-    name: config.name,
-    $refStrategy: "none",
-  }) as Record<string, unknown>;
+  const schema = draft7(config.schema, "inline");
+  const raw = { definitions: { [config.name]: schema } };
 
   return transformSchema(raw, config);
 }

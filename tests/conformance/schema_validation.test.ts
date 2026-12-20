@@ -9,7 +9,7 @@ import { resolve, join } from "node:path";
  *
  * This gate is COMPLEMENTARY to the existing "Schema Drift Guard" workflow and
  * tests/contract/schema_snapshots.test.ts. Those check that the committed JSON
- * Schemas still byte-match what zod-to-json-schema regenerates (a code->artifact
+ * Schemas still byte-match what the Draft 7 exporter regenerates (a code->artifact
  * consistency check). This gate instead asserts the committed artifacts are
  * themselves well-formed and that the committed example fixtures still validate
  * against them:

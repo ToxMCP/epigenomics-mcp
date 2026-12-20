@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { utcTimestamp } from "../contracts/formats.js";
 import type { EpigenomicsFeatureResponsePacket } from "../contracts/packets.js";
 import { MissingnessProfileSchema, MissingnessBandSchema } from "./missingness.js";
 import type { MissingnessProfile, MissingnessBand } from "./missingness.js";
@@ -70,7 +71,7 @@ export const DeterministicQcProfileSchema = z
     replicateSummary: ReplicateSummarySchema,
     batchSummary: BatchProvenanceSummarySchema,
     thresholdStatus: ThresholdStatusSchema,
-    generatedAt: z.string().datetime(),
+    generatedAt: utcTimestamp(),
   })
   .strict();
 

@@ -12,6 +12,10 @@ const sdkRoot = resolve(values["sdk-root"]);
 const serverRoot = resolve(values["server-root"]);
 const fixture = JSON.parse(readFileSync(resolve(values.fixtures), "utf8"));
 const modern = values.modern === "true";
+const sdkName = modern ? "@modelcontextprotocol/client" : "@modelcontextprotocol/sdk";
+const sdkPackage = JSON.parse(readFileSync(resolve(sdkRoot, "node_modules", sdkName, "package.json"), "utf8"));
+assert.equal(sdkPackage.name, sdkName);
+assert.match(sdkPackage.version, modern ? /^2[.]/ : /^1[.]/);
 const { Client } = await import(pathToFileURL(resolve(sdkRoot, modern ? "node_modules/@modelcontextprotocol/client/dist/index.mjs" : "node_modules/@modelcontextprotocol/sdk/dist/esm/client/index.js")));
 const { StdioClientTransport } = modern
   ? await import(pathToFileURL(resolve(sdkRoot, "node_modules/@modelcontextprotocol/client/dist/stdio.mjs")))
@@ -42,7 +46,7 @@ try {
   }
   for (const uri of fixture.resources) results[uri] = await client.readResource({ uri });
   assert.equal(client.getServerVersion()?.version, JSON.parse(readFileSync(resolve(serverRoot, "package.json"), "utf8")).version);
-  const report = { clientSDK: modern ? "2.2.0" : "1.31.0", protocol: modern ? client.getNegotiatedProtocolVersion() : "2025-11-25", serverInfo: client.getServerVersion(), catalog, results };
+  const report = { clientSDK: sdkPackage.version, protocol: modern ? client.getNegotiatedProtocolVersion() : "2025-11-25", serverInfo: client.getServerVersion(), catalog, results };
   writeFileSync(resolve(values.output), JSON.stringify(report, null, 2) + "\n");
   console.log(JSON.stringify({ clientSDK: report.clientSDK, tools: catalog.tools.length, resources: catalog.resources.length, workflows: Object.keys(results).length }));
 } catch (error) {

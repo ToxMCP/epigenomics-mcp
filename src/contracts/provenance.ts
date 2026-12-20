@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { utcTimestamp } from "./formats.js";
 import { GenomeBuildSchema } from "./coordinates.js";
 
 /**
@@ -10,7 +11,7 @@ export const ProvenanceRecordSchema = z
     toolName: z.string().min(1).describe("Tool or pipeline name"),
     toolVersion: z.string().min(1).describe("Tool version"),
     parameters: z.record(z.string(), z.unknown()).default({}),
-    timestamp: z.string().datetime().optional(),
+    timestamp: utcTimestamp().optional(),
     inputFiles: z.array(z.string()).default([]),
     outputFiles: z.array(z.string()).default([]),
   })
@@ -56,9 +57,7 @@ export const EpigenomicAnnotationTraceSchema = z
       .string()
       .min(1)
       .describe("Annotation release version"),
-    releaseDate: z
-      .string()
-      .datetime()
+    releaseDate: utcTimestamp()
       .optional()
       .describe("Release timestamp"),
     genomeBuild: GenomeBuildSchema.describe("Genome build for the annotation"),
