@@ -3,18 +3,37 @@
 [![CI](https://github.com/ToxMCP/epigenomics-mcp/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ToxMCP/epigenomics-mcp/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
 [![Status](https://img.shields.io/badge/Status-Audit--Ready%20Core-2E8B57)](./docs/validation-statement.md)
-[![Node](https://img.shields.io/badge/Node-20%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Node](https://img.shields.io/badge/Node-22%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![MCP](https://img.shields.io/badge/MCP-JSON--RPC-informational)](https://modelcontextprotocol.io/)
 
-> Part of **ToxMCP** Suite -> https://github.com/ToxMCP/toxmcp
+**Epigenomics MCP helps toxicologists check whether a study can answer a dose-response question.** Ask an AI assistant to review processed DNA methylation, chromatin accessibility or histone data, check the controls and replicates, and trace results back to the source files.
 
-**Public MCP server for processed epigenomic feature evidence qualification, coordinate/design validation, provenance-preserving packetization, and Bioactivity-PoD-ready handoff packaging.**
-It turns already-processed methylation, chromatin accessibility, histone mark, region-level, and summary epigenomic evidence into auditable qualification results and warning-bearing downstream packets without taking over raw FASTQ/IDAT preprocessing, peak calling, causal enhancer inference, PoD/BMD modelling, or regulatory conclusion generation.
+[Quick start](#quickstart-tldr) · [Public datasets](#full-public-data-validation) · [ToxMCP suite](https://github.com/ToxMCP/toxmcp)
 
-> Processed evidence in; qualified, warning-bearing, PoD-ready epigenomics packet out.
+<details>
+<summary>Did peak counts rise at every dose?</summary>
 
----
+An assessor asks an AI assistant to check a draft claim about [public ATAC-seq data](./benchmarks/fixtures/frozen_public/gse152749/SOURCE.md). At the highest concentration of retinoic acid, mean peak counts exceeded the control on all five chromosomes examined. Was that true at every concentration?
+
+![Mean ATAC-seq peak counts relative to control for chromosomes 1–5. All five are lower at 50 nM, three are higher at 200 nM and all five are higher at 400 nM.](./docs/figures/peak-counts.svg)
+
+**All five averages dipped below the control at 50 nM.** The [12 samples from GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152749) include three replicates per group. None of the ten summaries tested (peak counts and total signal for each chromosome) showed a statistically significant trend after adjustment for multiple testing.
+
+The reviewer can describe the dip and subsequent rise in the averages. Changes at individual genomic sites remain an open question.
+
+</details>
+
+<details>
+<summary>Can a file with 171,471 peaks support a dose-response analysis?</summary>
+
+[ENCODE file ENCFF205CPH](https://www.encodeproject.org/files/ENCFF205CPH/) passes the structural checks for all **171,471 peaks**. It combines three replicates from a single baseline condition. There are no treated groups to compare.
+
+Epigenomics MCP [flags the limitation](./benchmarks/public_validation/README.md) before analysis. The next step is to look for measurements at several concentrations with matched controls.
+
+</details>
+
+At [in4R](https://www.in4r.ai/services/toxicology-ai-agents), [Ivo Djidrovski, PhD](https://www.in4r.ai/founder) helps toxicology teams build study design and data quality checks into AI-assisted evidence reviews.
 
 ## Architecture
 
@@ -84,18 +103,17 @@ The released surface is intentionally bounded:
 | `🧪 Statistical calibration` | Release-gates exact ordered-trend references, exchangeable-null error control, strong-signal power, Monte Carlo agreement, and bounded bootstrap coverage while retaining assumption-violating stress tests as diagnostics. |
 | `🚦 Performance and release gates` | Exercises the real packet-validation and qualification engine at 10,000-feature scale alongside protocol, security, conformance, nondeterminism, and ordered-trend calibration checks. |
 
-## SDK2 migration candidate
+## SDK2 compatibility
 
-Version `0.3.0` supports MCP 2026-07-28 and older clients over stdio and HTTP.
-The published release remains `0.2.2`. The 17 tools, 16 audit resources,
+[Version 0.3.0](https://github.com/ToxMCP/epigenomics-mcp/releases/tag/v0.3.0) supports MCP 2026-07-28 and older clients over stdio and HTTP.
+The 17 tools, 16 audit resources,
 scientific schemas and qualification rules remain unchanged. See the
 [migration guide](docs/mcp-sdk2-migration.md) for compatibility checks and
 operator settings.
 
 ## Release gates
 
-The `0.3.0` candidate surface uses these deterministic gates for the bounded
-processed-evidence qualification scope:
+Version `0.3.0` uses the following checks for processed epigenomic evidence.
 
 - `npm run lint` and `npm test` cover source quality and behavior
 - `npm run smoke:mcp` exercises both transports through the official MCP client
@@ -358,7 +376,7 @@ Remote HTTP binding is deliberately explicit. Set a non-loopback
 
 ## Version and compatibility
 
-- Candidate package version: `0.3.0` (published release: `0.2.2`)
+- Package version: `0.3.0`
 - Schema version: `0.1.0`
 - Policy version: `0.1.0`
 - Node.js: `>=22` (Node.js 24 LTS recommended)
