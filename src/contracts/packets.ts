@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { utcTimestamp, uuidString } from "./formats.js";
 import { EpigenomicFeatureSchema } from "./features.js";
 import {
   ExperimentalDesignSchema,
@@ -22,7 +23,7 @@ export const EpigenomicsFeatureResponsePacketSchema = z
   .object({
     schemaVersion: z.literal("0.1.0"),
     schemaName: z.literal("EpigenomicsFeatureResponsePacket"),
-    packetId: z.string().uuid(),
+    packetId: uuidString(),
     datasetMetadataRef: z.string().min(1),
     designRef: z.string().min(1),
     features: z.array(EpigenomicFeatureSchema).min(1),
@@ -38,7 +39,7 @@ export const EpigenomicsFeatureResponsePacketSchema = z
       .strict(),
     qcReportRef: z.string().min(1),
     warnings: z.array(QualificationWarningSchema).default([]),
-    generatedAt: z.string().datetime(),
+    generatedAt: utcTimestamp(),
     chemicalExposureContext: ChemicalExposureContextSchema.optional().describe(
       "Chemical / exposure context when available",
     ),
@@ -62,6 +63,10 @@ export type EpigenomicsFeatureResponsePacket = z.infer<
   typeof EpigenomicsFeatureResponsePacketSchema
 >;
 
+// These messages are part of the handoff validation result.
+const handoffText = z.string().min(1, "String must contain at least 1 character(s)");
+const nonemptyList = "Array must contain at least 1 element(s)";
+
 /**
  * BioactivityPoDHandoffPacket – consumer contract for Bioactivity-PoD MCP.
  */
@@ -69,14 +74,14 @@ export const BioactivityPoDHandoffPacketSchema = z
   .object({
     schemaVersion: z.literal("0.1.0"),
     schemaName: z.literal("BioactivityPoDHandoffPacket"),
-    handoffId: z.string().min(1),
-    handoffName: z.string().min(1).optional(),
-    sourcePacketRef: z.string().min(1),
-    qualifiedFeatures: z.array(FeatureQualificationSchema).min(1),
+    handoffId: handoffText,
+    handoffName: handoffText.optional(),
+    sourcePacketRef: handoffText,
+    qualifiedFeatures: z.array(FeatureQualificationSchema).min(1, nonemptyList),
     excludedFeatures: z.array(FeatureQualificationSchema).default([]),
-    doseResponseReadySubset: z.array(z.string().min(1)).min(1),
+    doseResponseReadySubset: z.array(handoffText).min(1, nonemptyList),
     mandatoryCaveats: z.array(QualificationWarningSchema).default([]),
-    generatedAt: z.string().datetime(),
+    generatedAt: utcTimestamp(),
     persistenceStatus: z
       .enum(["persistent", "transient", "not_assessed", "unknown"])
       .optional()

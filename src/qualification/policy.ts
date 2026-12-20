@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { utcTimestamp } from "../contracts/formats.js";
 
 /**
  * Semver-compatible policy version.
@@ -335,7 +336,7 @@ export type FeatureFlags = z.infer<typeof FeatureFlagsSchema>;
  */
 export const PolicyOverrideProvenanceSchema = z
   .object({
-    overriddenAt: z.string().datetime().describe("ISO-8601 override timestamp"),
+    overriddenAt: utcTimestamp().describe("ISO-8601 override timestamp"),
     overriddenBy: z.string().min(1).describe("Entity that applied the override"),
     reason: z.string().min(1).describe("Human-readable override reason"),
     sourcePolicyVersion: PolicyVersionSchema.describe(

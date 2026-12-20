@@ -1,3 +1,4 @@
+import { z } from "zod";
 import {
   type FeatureQualification,
   type QualificationWarning,
@@ -99,6 +100,23 @@ function indexMappingPayloads(
 }
 
 /**
+ * EPI001 embeds structured validation diagnostics in the warning text.
+ * Preserve the published issue shapes and key order without retaining input data.
+ */
+function packetDiagnostic(issue: z.core.$ZodIssue) {
+  const { code, path, message } = issue;
+  if (code === "custom") return { code, message, path };
+  if (code === "invalid_format" && issue.format === "regex") {
+    return { validation: "regex", code: "invalid_string", message: "Invalid", path };
+  }
+  if (code === "invalid_value" && message === "Required") {
+    const expected = issue.values.map((value) => `'${String(value)}'`).join(" | ");
+    return { expected, received: "undefined", code: "invalid_type", path, message };
+  }
+  return issue;
+}
+
+/**
  * Qualify epigenomic features for downstream Bioactivity-PoD use.
  * Fail-closed: ambiguous or under-validated features are excluded.
  *
@@ -110,8 +128,13 @@ export function qualifyFeatures(
   packet: unknown,
   context: QualificationContext = {},
 ): QualificationResult {
-  const parseResult = EpigenomicsFeatureResponsePacketSchema.safeParse(packet);
+  const parseResult = EpigenomicsFeatureResponsePacketSchema.safeParse(packet, {
+    error: (issue) => issue.input === undefined && issue.inst instanceof z.ZodEnum
+      ? "Required"
+      : undefined,
+  });
   if (!parseResult.success) {
+    const diagnostics = parseResult.error.issues.map(packetDiagnostic);
     return {
       qualifiedCount: 0,
       excludedCount: 0,
@@ -119,7 +142,7 @@ export function qualifyFeatures(
         {
           warningCode: "EPI001_PACKET_SCHEMA_INVALID",
           severity: "error",
-          message: `Packet schema validation failed: ${parseResult.error.message}`,
+          message: `Packet schema validation failed: ${JSON.stringify(diagnostics, null, 2)}`,
           category: "missing_metadata",
           blocksDownstream: true,
         },

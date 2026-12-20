@@ -1,6 +1,16 @@
 import { z } from "zod";
+import { utcTimestamp } from "./formats.js";
 import { GenomeBuildSchema } from "./coordinates.js";
 import { SourceCoordinateSystemSchema } from "../validators/coordinate_validator.js";
+
+const coordinate = z.number({
+  error: ({ input }) => {
+    if (input === undefined) return "Required";
+    if (typeof input === "number") return undefined;
+    const received = input === null ? "null" : Array.isArray(input) ? "array" : typeof input;
+    return "Expected number, received " + received;
+  },
+}).int();
 
 /**
  * Input record for coordinate conversion.
@@ -12,8 +22,8 @@ import { SourceCoordinateSystemSchema } from "../validators/coordinate_validator
 export const CoordinateConversionInputSchema = z
   .object({
     chrom: z.string().min(1).describe("Chromosome identifier"),
-    start: z.number().int().describe("Start coordinate in original system"),
-    end: z.number().int().describe("End coordinate in original system"),
+    start: coordinate.describe("Start coordinate in original system"),
+    end: coordinate.describe("End coordinate in original system"),
     sourceSystem: SourceCoordinateSystemSchema.describe(
       "Original coordinate system",
     ),
@@ -45,9 +55,7 @@ export const CoordinateConversionProvenanceSchema = z
     originalSystem: SourceCoordinateSystemSchema.describe(
       "Original coordinate system",
     ),
-    convertedAt: z
-      .string()
-      .datetime()
+    convertedAt: utcTimestamp()
       .describe("ISO-8601 timestamp of conversion"),
     conversionOperation: z
       .string()

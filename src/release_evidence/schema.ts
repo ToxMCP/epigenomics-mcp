@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { utcTimestamp } from "../contracts/formats.js";
 
 export const ReleaseEvidenceChecksumSchema = z
   .object({
@@ -24,12 +25,12 @@ export const ReleaseEvidenceSchema = z
         policyVersion: z.string().min(1),
       })
       .strict(),
-    generatedAt: z.string().datetime(),
+    generatedAt: utcTimestamp(),
     command: z
       .object({
         name: z.string().min(1),
-        startedAt: z.string().datetime(),
-        finishedAt: z.string().datetime(),
+        startedAt: utcTimestamp(),
+        finishedAt: utcTimestamp(),
       })
       .strict(),
     environment: z

@@ -3,15 +3,15 @@
     "id": "epigenomics-mcp@0.3.0",
     "name": "epigenomics-mcp",
     "version": "0.3.0",
-    "size": 828924,
-    "unpackedSize": 4727246,
-    "shasum": "d7a9391617dd864518a0544b33cbcca906c1f74a",
-    "integrity": "sha512-T7/CNL0XcP9W4HWuiMiGkk48vY+DGTVdrOa8Ibp3rbpW3xvpgGzvpm59mCUjXhAyhHEajtn+wYwlKSI+oVkBFQ==",
+    "size": 796092,
+    "unpackedSize": 3881633,
+    "shasum": "c0a040cec32375144c26a11c4dbb737b9d3868fb",
+    "integrity": "sha512-lg77URfl+0uL0H3OEicWWTZvpxu5BlNRicDjNk/UxoouB1SCOmo0bR3W+qU+d78KeJRQoCvN537OeE1CGVR8Kw==",
     "filename": "epigenomics-mcp-0.3.0.tgz",
     "files": [
       {
         "path": "CHANGELOG.md",
-        "size": 8630,
+        "size": 9024,
         "mode": 420
       },
       {
@@ -791,12 +791,12 @@
       },
       {
         "path": "dist/benchmarks/manifest.d.ts",
-        "size": 6768,
+        "size": 3077,
         "mode": 420
       },
       {
         "path": "dist/benchmarks/manifest.d.ts.map",
-        "size": 681,
+        "size": 607,
         "mode": 420
       },
       {
@@ -811,12 +811,12 @@
       },
       {
         "path": "dist/benchmarks/public_fixtures.d.ts",
-        "size": 17054,
+        "size": 8721,
         "mode": 420
       },
       {
         "path": "dist/benchmarks/public_fixtures.d.ts.map",
-        "size": 1857,
+        "size": 1714,
         "mode": 420
       },
       {
@@ -871,32 +871,32 @@
       },
       {
         "path": "dist/contracts/base.d.ts",
-        "size": 8479,
+        "size": 3832,
         "mode": 420
       },
       {
         "path": "dist/contracts/base.d.ts.map",
-        "size": 802,
+        "size": 688,
         "mode": 420
       },
       {
         "path": "dist/contracts/base.js",
-        "size": 3113,
+        "size": 3115,
         "mode": 420
       },
       {
         "path": "dist/contracts/base.js.map",
-        "size": 2617,
+        "size": 2595,
         "mode": 420
       },
       {
         "path": "dist/contracts/context.d.ts",
-        "size": 10118,
+        "size": 5408,
         "mode": 420
       },
       {
         "path": "dist/contracts/context.d.ts.map",
-        "size": 1188,
+        "size": 1077,
         "mode": 420
       },
       {
@@ -911,32 +911,32 @@
       },
       {
         "path": "dist/contracts/coordinate_conversion.d.ts",
-        "size": 21163,
+        "size": 7344,
         "mode": 420
       },
       {
         "path": "dist/contracts/coordinate_conversion.d.ts.map",
-        "size": 1164,
+        "size": 927,
         "mode": 420
       },
       {
         "path": "dist/contracts/coordinate_conversion.js",
-        "size": 3981,
+        "size": 4351,
         "mode": 420
       },
       {
         "path": "dist/contracts/coordinate_conversion.js.map",
-        "size": 2716,
+        "size": 3081,
         "mode": 420
       },
       {
         "path": "dist/contracts/coordinates.d.ts",
-        "size": 3449,
+        "size": 2133,
         "mode": 420
       },
       {
         "path": "dist/contracts/coordinates.d.ts.map",
-        "size": 690,
+        "size": 679,
         "mode": 420
       },
       {
@@ -951,32 +951,32 @@
       },
       {
         "path": "dist/contracts/dataset.d.ts",
-        "size": 3519,
+        "size": 3313,
         "mode": 420
       },
       {
         "path": "dist/contracts/dataset.d.ts.map",
-        "size": 760,
+        "size": 796,
         "mode": 420
       },
       {
         "path": "dist/contracts/dataset.js",
-        "size": 2230,
+        "size": 2250,
         "mode": 420
       },
       {
         "path": "dist/contracts/dataset.js.map",
-        "size": 1787,
+        "size": 1804,
         "mode": 420
       },
       {
         "path": "dist/contracts/design.d.ts",
-        "size": 26944,
+        "size": 9570,
         "mode": 420
       },
       {
         "path": "dist/contracts/design.d.ts.map",
-        "size": 1970,
+        "size": 1587,
         "mode": 420
       },
       {
@@ -990,13 +990,33 @@
         "mode": 420
       },
       {
+        "path": "dist/contracts/draft7.d.ts",
+        "size": 456,
+        "mode": 420
+      },
+      {
+        "path": "dist/contracts/draft7.d.ts.map",
+        "size": 322,
+        "mode": 420
+      },
+      {
+        "path": "dist/contracts/draft7.js",
+        "size": 3452,
+        "mode": 420
+      },
+      {
+        "path": "dist/contracts/draft7.js.map",
+        "size": 3419,
+        "mode": 420
+      },
+      {
         "path": "dist/contracts/features.d.ts",
-        "size": 80280,
+        "size": 20736,
         "mode": 420
       },
       {
         "path": "dist/contracts/features.d.ts.map",
-        "size": 3180,
+        "size": 2154,
         "mode": 420
       },
       {
@@ -1007,6 +1027,26 @@
       {
         "path": "dist/contracts/features.js.map",
         "size": 15698,
+        "mode": 420
+      },
+      {
+        "path": "dist/contracts/formats.d.ts",
+        "size": 567,
+        "mode": 420
+      },
+      {
+        "path": "dist/contracts/formats.d.ts.map",
+        "size": 292,
+        "mode": 420
+      },
+      {
+        "path": "dist/contracts/formats.js",
+        "size": 931,
+        "mode": 420
+      },
+      {
+        "path": "dist/contracts/formats.js.map",
+        "size": 959,
         "mode": 420
       },
       {
@@ -1031,12 +1071,12 @@
       },
       {
         "path": "dist/contracts/mapping.d.ts",
-        "size": 29367,
+        "size": 12708,
         "mode": 420
       },
       {
         "path": "dist/contracts/mapping.d.ts.map",
-        "size": 1611,
+        "size": 1404,
         "mode": 420
       },
       {
@@ -1051,12 +1091,12 @@
       },
       {
         "path": "dist/contracts/measurement_semantics.d.ts",
-        "size": 1504,
+        "size": 1721,
         "mode": 420
       },
       {
         "path": "dist/contracts/measurement_semantics.d.ts.map",
-        "size": 682,
+        "size": 693,
         "mode": 420
       },
       {
@@ -1071,82 +1111,82 @@
       },
       {
         "path": "dist/contracts/packets.d.ts",
-        "size": 85025,
+        "size": 21711,
         "mode": 420
       },
       {
         "path": "dist/contracts/packets.d.ts.map",
-        "size": 2025,
+        "size": 899,
         "mode": 420
       },
       {
         "path": "dist/contracts/packets.js",
-        "size": 3542,
+        "size": 3796,
         "mode": 420
       },
       {
         "path": "dist/contracts/packets.js.map",
-        "size": 3064,
+        "size": 3029,
         "mode": 420
       },
       {
         "path": "dist/contracts/provenance.d.ts",
-        "size": 8174,
+        "size": 3799,
         "mode": 420
       },
       {
         "path": "dist/contracts/provenance.d.ts.map",
-        "size": 937,
+        "size": 814,
         "mode": 420
       },
       {
         "path": "dist/contracts/provenance.js",
-        "size": 3468,
+        "size": 3481,
         "mode": 420
       },
       {
         "path": "dist/contracts/provenance.js.map",
-        "size": 3139,
+        "size": 3131,
         "mode": 420
       },
       {
         "path": "dist/contracts/qc.d.ts",
-        "size": 20286,
+        "size": 7610,
         "mode": 420
       },
       {
         "path": "dist/contracts/qc.d.ts.map",
-        "size": 1424,
+        "size": 1111,
         "mode": 420
       },
       {
         "path": "dist/contracts/qc.js",
-        "size": 3741,
+        "size": 3779,
         "mode": 420
       },
       {
         "path": "dist/contracts/qc.js.map",
-        "size": 3665,
+        "size": 3681,
         "mode": 420
       },
       {
         "path": "dist/contracts/qualification.d.ts",
-        "size": 16376,
+        "size": 10131,
         "mode": 420
       },
       {
         "path": "dist/contracts/qualification.d.ts.map",
-        "size": 1487,
+        "size": 1415,
         "mode": 420
       },
       {
         "path": "dist/contracts/qualification.js",
-        "size": 7859,
+        "size": 7904,
         "mode": 420
       },
       {
         "path": "dist/contracts/qualification.js.map",
-        "size": 6088,
+        "size": 6089,
         "mode": 420
       },
       {
@@ -1191,12 +1231,12 @@
       },
       {
         "path": "dist/coordinate_mapping/region_to_gene.d.ts",
-        "size": 5153,
+        "size": 3647,
         "mode": 420
       },
       {
         "path": "dist/coordinate_mapping/region_to_gene.d.ts.map",
-        "size": 1419,
+        "size": 1364,
         "mode": 420
       },
       {
@@ -1231,17 +1271,17 @@
       },
       {
         "path": "dist/epimcp/config.d.ts",
-        "size": 19137,
+        "size": 6532,
         "mode": 420
       },
       {
         "path": "dist/epimcp/config.d.ts.map",
-        "size": 1521,
+        "size": 1212,
         "mode": 420
       },
       {
         "path": "dist/epimcp/config.js",
-        "size": 13514,
+        "size": 13520,
         "mode": 420
       },
       {
@@ -1291,12 +1331,12 @@
       },
       {
         "path": "dist/epimcp/manifest.d.ts",
-        "size": 6246,
+        "size": 3194,
         "mode": 420
       },
       {
         "path": "dist/epimcp/manifest.d.ts.map",
-        "size": 1143,
+        "size": 1048,
         "mode": 420
       },
       {
@@ -1351,42 +1391,42 @@
       },
       {
         "path": "dist/epimcp/standard_schema.d.ts",
-        "size": 351,
+        "size": 354,
         "mode": 420
       },
       {
         "path": "dist/epimcp/standard_schema.d.ts.map",
-        "size": 399,
+        "size": 404,
         "mode": 420
       },
       {
         "path": "dist/epimcp/standard_schema.js",
-        "size": 955,
+        "size": 860,
         "mode": 420
       },
       {
         "path": "dist/epimcp/standard_schema.js.map",
-        "size": 912,
+        "size": 832,
         "mode": 420
       },
       {
         "path": "dist/epimcp/tool_registry.d.ts",
-        "size": 415327,
+        "size": 92406,
         "mode": 420
       },
       {
         "path": "dist/epimcp/tool_registry.d.ts.map",
-        "size": 9911,
+        "size": 3788,
         "mode": 420
       },
       {
         "path": "dist/epimcp/tool_registry.js",
-        "size": 52741,
+        "size": 52783,
         "mode": 420
       },
       {
         "path": "dist/epimcp/tool_registry.js.map",
-        "size": 39644,
+        "size": 39637,
         "mode": 420
       },
       {
@@ -1431,12 +1471,12 @@
       },
       {
         "path": "dist/ingestion/csv_reader.d.ts",
-        "size": 3696,
+        "size": 2590,
         "mode": 420
       },
       {
         "path": "dist/ingestion/csv_reader.d.ts.map",
-        "size": 673,
+        "size": 659,
         "mode": 420
       },
       {
@@ -1451,12 +1491,12 @@
       },
       {
         "path": "dist/ingestion/design_reader.d.ts",
-        "size": 17041,
+        "size": 5567,
         "mode": 420
       },
       {
         "path": "dist/ingestion/design_reader.d.ts.map",
-        "size": 1112,
+        "size": 836,
         "mode": 420
       },
       {
@@ -1471,12 +1511,12 @@
       },
       {
         "path": "dist/ingestion/feature_table.d.ts",
-        "size": 44057,
+        "size": 14252,
         "mode": 420
       },
       {
         "path": "dist/ingestion/feature_table.d.ts.map",
-        "size": 1967,
+        "size": 1502,
         "mode": 420
       },
       {
@@ -1491,12 +1531,12 @@
       },
       {
         "path": "dist/ingestion/feature_type_classifier.d.ts",
-        "size": 16716,
+        "size": 9980,
         "mode": 420
       },
       {
         "path": "dist/ingestion/feature_type_classifier.d.ts.map",
-        "size": 1707,
+        "size": 1637,
         "mode": 420
       },
       {
@@ -1511,12 +1551,12 @@
       },
       {
         "path": "dist/ingestion/format_detection.d.ts",
-        "size": 4291,
+        "size": 3381,
         "mode": 420
       },
       {
         "path": "dist/ingestion/format_detection.d.ts.map",
-        "size": 780,
+        "size": 802,
         "mode": 420
       },
       {
@@ -1551,12 +1591,12 @@
       },
       {
         "path": "dist/ingestion/long_format.d.ts",
-        "size": 8208,
+        "size": 4079,
         "mode": 420
       },
       {
         "path": "dist/ingestion/long_format.d.ts.map",
-        "size": 969,
+        "size": 857,
         "mode": 420
       },
       {
@@ -1571,12 +1611,12 @@
       },
       {
         "path": "dist/ingestion/methylation_classifier.d.ts",
-        "size": 8250,
+        "size": 5974,
         "mode": 420
       },
       {
         "path": "dist/ingestion/methylation_classifier.d.ts.map",
-        "size": 1354,
+        "size": 1341,
         "mode": 420
       },
       {
@@ -1591,12 +1631,12 @@
       },
       {
         "path": "dist/ingestion/mixed_feature_handler.d.ts",
-        "size": 13036,
+        "size": 9457,
         "mode": 420
       },
       {
         "path": "dist/ingestion/mixed_feature_handler.d.ts.map",
-        "size": 1759,
+        "size": 1784,
         "mode": 420
       },
       {
@@ -1611,12 +1651,12 @@
       },
       {
         "path": "dist/ingestion/region_feature_classifier.d.ts",
-        "size": 9743,
+        "size": 6791,
         "mode": 420
       },
       {
         "path": "dist/ingestion/region_feature_classifier.d.ts.map",
-        "size": 1407,
+        "size": 1393,
         "mode": 420
       },
       {
@@ -1631,12 +1671,12 @@
       },
       {
         "path": "dist/ingestion/streaming_ingest.d.ts",
-        "size": 3519,
+        "size": 1842,
         "mode": 420
       },
       {
         "path": "dist/ingestion/streaming_ingest.d.ts.map",
-        "size": 655,
+        "size": 608,
         "mode": 420
       },
       {
@@ -1651,12 +1691,12 @@
       },
       {
         "path": "dist/ingestion/table_adapters.d.ts",
-        "size": 17800,
+        "size": 8015,
         "mode": 420
       },
       {
         "path": "dist/ingestion/table_adapters.d.ts.map",
-        "size": 1561,
+        "size": 1348,
         "mode": 420
       },
       {
@@ -1671,12 +1711,12 @@
       },
       {
         "path": "dist/ingestion/wide_format.d.ts",
-        "size": 7853,
+        "size": 3937,
         "mode": 420
       },
       {
         "path": "dist/ingestion/wide_format.d.ts.map",
-        "size": 1073,
+        "size": 964,
         "mode": 420
       },
       {
@@ -1691,22 +1731,22 @@
       },
       {
         "path": "dist/integrations/annotation_client.d.ts",
-        "size": 25429,
+        "size": 16001,
         "mode": 420
       },
       {
         "path": "dist/integrations/annotation_client.d.ts.map",
-        "size": 5643,
+        "size": 5419,
         "mode": 420
       },
       {
         "path": "dist/integrations/annotation_client.js",
-        "size": 17435,
+        "size": 17417,
         "mode": 420
       },
       {
         "path": "dist/integrations/annotation_client.js.map",
-        "size": 15698,
+        "size": 15401,
         "mode": 420
       },
       {
@@ -1751,12 +1791,12 @@
       },
       {
         "path": "dist/mapping/annotation_guardrails.d.ts",
-        "size": 30476,
+        "size": 11318,
         "mode": 420
       },
       {
         "path": "dist/mapping/annotation_guardrails.d.ts.map",
-        "size": 1924,
+        "size": 1660,
         "mode": 420
       },
       {
@@ -1771,22 +1811,22 @@
       },
       {
         "path": "dist/mapping/pathway.d.ts",
-        "size": 4547,
+        "size": 2675,
         "mode": 420
       },
       {
         "path": "dist/mapping/pathway.d.ts.map",
-        "size": 692,
+        "size": 662,
         "mode": 420
       },
       {
         "path": "dist/mapping/pathway.js",
-        "size": 3464,
+        "size": 3513,
         "mode": 420
       },
       {
         "path": "dist/mapping/pathway.js.map",
-        "size": 2567,
+        "size": 2585,
         "mode": 420
       },
       {
@@ -1831,12 +1871,12 @@
       },
       {
         "path": "dist/qc/cell_composition.d.ts",
-        "size": 15946,
+        "size": 9425,
         "mode": 420
       },
       {
         "path": "dist/qc/cell_composition.d.ts.map",
-        "size": 1856,
+        "size": 1732,
         "mode": 420
       },
       {
@@ -1851,12 +1891,12 @@
       },
       {
         "path": "dist/qc/cytotoxicity.d.ts",
-        "size": 19400,
+        "size": 10162,
         "mode": 420
       },
       {
         "path": "dist/qc/cytotoxicity.d.ts.map",
-        "size": 1982,
+        "size": 1794,
         "mode": 420
       },
       {
@@ -1871,32 +1911,32 @@
       },
       {
         "path": "dist/qc/deterministic_profile.d.ts",
-        "size": 23838,
+        "size": 9112,
         "mode": 420
       },
       {
         "path": "dist/qc/deterministic_profile.d.ts.map",
-        "size": 1356,
+        "size": 1068,
         "mode": 420
       },
       {
         "path": "dist/qc/deterministic_profile.js",
-        "size": 7232,
+        "size": 7281,
         "mode": 420
       },
       {
         "path": "dist/qc/deterministic_profile.js.map",
-        "size": 5382,
+        "size": 5400,
         "mode": 420
       },
       {
         "path": "dist/qc/missingness.d.ts",
-        "size": 7512,
+        "size": 4430,
         "mode": 420
       },
       {
         "path": "dist/qc/missingness.d.ts.map",
-        "size": 1357,
+        "size": 1288,
         "mode": 420
       },
       {
@@ -1931,12 +1971,12 @@
       },
       {
         "path": "dist/qc/report_builder.d.ts",
-        "size": 6063,
+        "size": 3348,
         "mode": 420
       },
       {
         "path": "dist/qc/report_builder.d.ts.map",
-        "size": 796,
+        "size": 743,
         "mode": 420
       },
       {
@@ -1951,12 +1991,12 @@
       },
       {
         "path": "dist/qc/variance.d.ts",
-        "size": 2758,
+        "size": 1474,
         "mode": 420
       },
       {
         "path": "dist/qc/variance.d.ts.map",
-        "size": 658,
+        "size": 623,
         "mode": 420
       },
       {
@@ -2021,12 +2061,12 @@
       },
       {
         "path": "dist/qualification/engine.js",
-        "size": 6680,
+        "size": 7672,
         "mode": 420
       },
       {
         "path": "dist/qualification/engine.js.map",
-        "size": 5010,
+        "size": 5987,
         "mode": 420
       },
       {
@@ -2061,7 +2101,7 @@
       },
       {
         "path": "dist/qualification/packet_builder.js",
-        "size": 10203,
+        "size": 10197,
         "mode": 420
       },
       {
@@ -2071,22 +2111,22 @@
       },
       {
         "path": "dist/qualification/policy.d.ts",
-        "size": 30342,
+        "size": 14835,
         "mode": 420
       },
       {
         "path": "dist/qualification/policy.d.ts.map",
-        "size": 3308,
+        "size": 3078,
         "mode": 420
       },
       {
         "path": "dist/qualification/policy.js",
-        "size": 15653,
+        "size": 15702,
         "mode": 420
       },
       {
         "path": "dist/qualification/policy.js.map",
-        "size": 9908,
+        "size": 9926,
         "mode": 420
       },
       {
@@ -2131,22 +2171,22 @@
       },
       {
         "path": "dist/release_evidence/schema.d.ts",
-        "size": 6448,
+        "size": 1984,
         "mode": 420
       },
       {
         "path": "dist/release_evidence/schema.d.ts.map",
-        "size": 608,
+        "size": 422,
         "mode": 420
       },
       {
         "path": "dist/release_evidence/schema.js",
-        "size": 1972,
+        "size": 2007,
         "mode": 420
       },
       {
         "path": "dist/release_evidence/schema.js.map",
-        "size": 2567,
+        "size": 2535,
         "mode": 420
       },
       {
@@ -2171,22 +2211,22 @@
       },
       {
         "path": "dist/reports/mapping_report.d.ts",
-        "size": 41154,
+        "size": 13921,
         "mode": 420
       },
       {
         "path": "dist/reports/mapping_report.d.ts.map",
-        "size": 2084,
+        "size": 1601,
         "mode": 420
       },
       {
         "path": "dist/reports/mapping_report.js",
-        "size": 11529,
+        "size": 11599,
         "mode": 420
       },
       {
         "path": "dist/reports/mapping_report.js.map",
-        "size": 9024,
+        "size": 9027,
         "mode": 420
       },
       {
@@ -2231,27 +2271,27 @@
       },
       {
         "path": "dist/response_pattern/assessment.d.ts",
-        "size": 27687,
+        "size": 10640,
         "mode": 420
       },
       {
         "path": "dist/response_pattern/assessment.d.ts.map",
-        "size": 1550,
+        "size": 1206,
         "mode": 420
       },
       {
         "path": "dist/response_pattern/assessment.js",
-        "size": 16484,
+        "size": 16460,
         "mode": 420
       },
       {
         "path": "dist/response_pattern/assessment.js.map",
-        "size": 14192,
+        "size": 14156,
         "mode": 420
       },
       {
         "path": "dist/scripts/export-schemas.d.ts",
-        "size": 1455,
+        "size": 1443,
         "mode": 420
       },
       {
@@ -2261,12 +2301,12 @@
       },
       {
         "path": "dist/scripts/export-schemas.js",
-        "size": 5590,
+        "size": 5577,
         "mode": 420
       },
       {
         "path": "dist/scripts/export-schemas.js.map",
-        "size": 4077,
+        "size": 4114,
         "mode": 420
       },
       {
@@ -2291,52 +2331,52 @@
       },
       {
         "path": "dist/summarization/group_summary.d.ts",
-        "size": 4778,
+        "size": 2774,
         "mode": 420
       },
       {
         "path": "dist/summarization/group_summary.d.ts.map",
-        "size": 838,
+        "size": 766,
         "mode": 420
       },
       {
         "path": "dist/summarization/group_summary.js",
-        "size": 5691,
+        "size": 5747,
         "mode": 420
       },
       {
         "path": "dist/summarization/group_summary.js.map",
-        "size": 4613,
+        "size": 4616,
         "mode": 420
       },
       {
         "path": "dist/summarization/replicate_consistency.d.ts",
-        "size": 7925,
+        "size": 3765,
         "mode": 420
       },
       {
         "path": "dist/summarization/replicate_consistency.d.ts.map",
-        "size": 911,
+        "size": 779,
         "mode": 420
       },
       {
         "path": "dist/summarization/replicate_consistency.js",
-        "size": 9142,
+        "size": 9198,
         "mode": 420
       },
       {
         "path": "dist/summarization/replicate_consistency.js.map",
-        "size": 7393,
+        "size": 7396,
         "mode": 420
       },
       {
         "path": "dist/trend/calibration.d.ts",
-        "size": 20553,
+        "size": 5554,
         "mode": 420
       },
       {
         "path": "dist/trend/calibration.d.ts.map",
-        "size": 878,
+        "size": 446,
         "mode": 420
       },
       {
@@ -2351,12 +2391,12 @@
       },
       {
         "path": "dist/trend/ordered_trend.d.ts",
-        "size": 45722,
+        "size": 14836,
         "mode": 420
       },
       {
         "path": "dist/trend/ordered_trend.d.ts.map",
-        "size": 2879,
+        "size": 2200,
         "mode": 420
       },
       {
@@ -2391,12 +2431,12 @@
       },
       {
         "path": "dist/validators/coordinate_validator.d.ts",
-        "size": 1854,
+        "size": 1780,
         "mode": 420
       },
       {
         "path": "dist/validators/coordinate_validator.d.ts.map",
-        "size": 698,
+        "size": 694,
         "mode": 420
       },
       {
@@ -2431,12 +2471,12 @@
       },
       {
         "path": "dist/validators/design_validation_report.d.ts",
-        "size": 24123,
+        "size": 10685,
         "mode": 420
       },
       {
         "path": "dist/validators/design_validation_report.d.ts.map",
-        "size": 1925,
+        "size": 1637,
         "mode": 420
       },
       {
@@ -2471,12 +2511,12 @@
       },
       {
         "path": "dist/validators/design.d.ts",
-        "size": 5883,
+        "size": 2919,
         "mode": 420
       },
       {
         "path": "dist/validators/design.d.ts.map",
-        "size": 515,
+        "size": 464,
         "mode": 420
       },
       {
@@ -2571,12 +2611,12 @@
       },
       {
         "path": "dist/validators/replicate_validator.d.ts",
-        "size": 12051,
+        "size": 6339,
         "mode": 420
       },
       {
         "path": "dist/validators/replicate_validator.d.ts.map",
-        "size": 1315,
+        "size": 1152,
         "mode": 420
       },
       {
@@ -2591,12 +2631,12 @@
       },
       {
         "path": "dist/validators/sample_coverage.d.ts",
-        "size": 7293,
+        "size": 4369,
         "mode": 420
       },
       {
         "path": "dist/validators/sample_coverage.d.ts.map",
-        "size": 1114,
+        "size": 1028,
         "mode": 420
       },
       {
@@ -2646,7 +2686,7 @@
       },
       {
         "path": "docs/mcp-sdk2-migration.md",
-        "size": 3673,
+        "size": 3572,
         "mode": 420
       },
       {
@@ -2801,7 +2841,7 @@
       },
       {
         "path": "package.json",
-        "size": 6027,
+        "size": 5953,
         "mode": 420
       },
       {
@@ -3166,7 +3206,7 @@
       },
       {
         "path": "uv.lock",
-        "size": 534324,
+        "size": 535892,
         "mode": 420
       },
       {
@@ -3470,7 +3510,7 @@
         "mode": 420
       }
     ],
-    "entryCount": 692,
+    "entryCount": 700,
     "bundled": []
   }
 ]

@@ -1,15 +1,15 @@
-import { z } from "zod";
-import { zodToJsonSchema } from "zod-to-json-schema";
+import type { z } from "zod";
+import { draft7 } from "../contracts/draft7.js";
 import type { StandardSchemaWithJSON } from "@modelcontextprotocol/server";
 
-/** Preserve released Zod 3 validation and Draft 7 catalogs at the SDK boundary. */
-export function toMcpSchema<T extends z.ZodTypeAny>(
+/** Expose Zod 4 validation and the released Draft 7 catalog at the SDK boundary. */
+export function toMcpSchema<T extends z.ZodType>(
   schema: T,
 ): StandardSchemaWithJSON<z.input<T>, z.output<T>> {
   return {
     "~standard": {
       version: 1,
-      vendor: "epigenomics-zod3",
+      vendor: "epigenomics-zod4",
       validate: async (value: unknown) => {
         const result = await schema.safeParseAsync(value);
         if (result.success) {
@@ -20,8 +20,8 @@ export function toMcpSchema<T extends z.ZodTypeAny>(
         };
       },
       jsonSchema: {
-        input: () => zodToJsonSchema(schema, { strictUnions: true, pipeStrategy: "input" }),
-        output: () => zodToJsonSchema(schema, { strictUnions: true, pipeStrategy: "output" }),
+        input: () => draft7(schema, "catalog"),
+        output: () => draft7(schema, "catalog"),
       },
     },
   };

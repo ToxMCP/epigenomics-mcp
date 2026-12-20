@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { utcTimestamp } from "./formats.js";
 import { MissingnessProfileSchema } from "../qc/missingness.js";
 
 /**
@@ -137,7 +138,7 @@ export const EpigenomicsQCReportSchema = z
     acceptedCount: z.number().int().nonnegative(),
     excludedCount: z.number().int().nonnegative(),
     warningCount: z.number().int().nonnegative(),
-    generatedAt: z.string().datetime(),
+    generatedAt: utcTimestamp(),
   })
   .strict();
 
