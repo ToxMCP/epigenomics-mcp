@@ -141,7 +141,7 @@ function buildQualificationReasons(
  * Generate a deterministic immutable object ID from canonical content.
  *
  * Uses SHA-256 of the supplied parts, formatted as a UUID-compatible
- * string so that it passes Zod .uuid() validation.
+ * string for the packet identifier contract.
  */
 function deterministicId(...parts: string[]): string {
   const hash = createHash("sha256").update(parts.join("|")).digest("hex");

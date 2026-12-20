@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { utcTimestamp } from "../contracts/formats.js";
 import {
   RegionToGeneMappingSchema,
   type RegionToGeneMapping,
@@ -25,7 +26,7 @@ export const EpigenomicsPathwayCoverageSchema = z
       .array(z.string().min(1))
       .describe("Features with no mapping attempt"),
     warnings: z.array(QualificationWarningSchema).default([]),
-    generatedAt: z.string().datetime(),
+    generatedAt: utcTimestamp(),
   })
   .strict();
 

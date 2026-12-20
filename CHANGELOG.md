@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Update the MCP client and server to 2.4.0 and the Node adapter to 2.1.2.
+  Use Zod 4.6.7 and its native Draft 7 exporter. Preserve the published
+  tool schemas and benchmark outputs. Validation now rejects unsafe
+  integers and non-finite numbers.
+- Refresh the isolated SDK 1 client, npm and optional Python dependency
+  locks. Record the installed SDK versions in the compatibility tests.
+
 ## [0.3.0] - Unreleased
 
 - Migrate the active TypeScript server to stable MCP SDK 2.2.0 with modern

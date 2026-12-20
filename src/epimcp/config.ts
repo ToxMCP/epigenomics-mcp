@@ -236,22 +236,22 @@ export const ConfigSchema = z.object({
     .default(["GRCh37", "GRCh38", "hg19", "hg38", "mm9", "mm10", "mm39", "rn6", "rn7"]),
 
   // Coordinate defaults
-  coordinateDefaults: CoordinateDefaultsSchema.default({}),
+  coordinateDefaults: CoordinateDefaultsSchema.prefault({}),
 
   // Missingness thresholds
-  missingnessThresholds: MissingnessThresholdsSchema.default({}),
+  missingnessThresholds: MissingnessThresholdsSchema.prefault({}),
 
   // Replicate thresholds
-  replicateThresholds: ReplicateThresholdsSchema.default({}),
+  replicateThresholds: ReplicateThresholdsSchema.prefault({}),
 
   // Feature flags (aligned with qualification policy feature flags)
-  featureFlags: FeatureFlagsSchema.default({}),
+  featureFlags: FeatureFlagsSchema.prefault({}),
 
   // Local snapshot paths
-  localSnapshotPaths: LocalSnapshotPathsSchema.default({}),
+  localSnapshotPaths: LocalSnapshotPathsSchema.prefault({}),
 
   // MCP file access policy
-  fileAccess: FileAccessPolicySchema.default({}),
+  fileAccess: FileAccessPolicySchema.prefault({}),
 });
 
 export type Config = z.infer<typeof ConfigSchema>;

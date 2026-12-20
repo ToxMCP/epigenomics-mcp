@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { utcTimestamp } from "./formats.js";
 import { ModalitySchema } from "./features.js";
 
 /**
@@ -100,9 +101,7 @@ export const EpigenomicsDatasetMetadataSchema = z
       .optional()
       .describe("Reference genome build"),
     description: z.string().optional().describe("Dataset description"),
-    createdAt: z
-      .string()
-      .datetime()
+    createdAt: utcTimestamp()
       .describe("ISO-8601 creation timestamp"),
   })
   .strict();
