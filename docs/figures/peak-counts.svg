@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="340" viewBox="0 0 840 340" role="img" aria-labelledby="name description" font-family="Arial, Helvetica, sans-serif">
+<title id="name">Peak counts at three concentrations of retinoic acid</title><desc id="description">Percentage difference between each group&#x27;s mean chromosome peak count and the vehicle control. The first five chromosomes show lower means at 50 nM and higher means at 400 nM. Each mean uses three biological replicates.</desc>
+<rect x="0" y="0" width="840" height="340" rx="14" fill="#0b151f"/>
+<text x="25" y="34" text-anchor="start" font-size="22" fill="#edf5fc" font-weight="600">Mean ATAC-seq peak count vs control</text>
+<text x="812" y="34" text-anchor="end" font-size="20" fill="#b1c4d2" font-weight="500">Retinoic acid  ·  72 h</text>
+<text x="254" y="79" text-anchor="middle" font-size="21" fill="#b1c4d2" font-weight="600">50 nM</text>
+<text x="479" y="79" text-anchor="middle" font-size="21" fill="#b1c4d2" font-weight="600">200 nM</text>
+<text x="704" y="79" text-anchor="middle" font-size="21" fill="#b1c4d2" font-weight="600">400 nM</text>
+<text x="29" y="119" text-anchor="start" font-size="21" fill="#edf5fc" font-weight="500">Chr 1</text>
+<rect x="145" y="92" width="218" height="40" rx="6" fill="#60472b"/>
+<text x="254" y="120" text-anchor="middle" font-size="23" fill="#f4c783" font-weight="600">−4.3%</text>
+<rect x="370" y="92" width="218" height="40" rx="6" fill="#312c25"/>
+<text x="479" y="120" text-anchor="middle" font-size="23" fill="#f4c783" font-weight="600">−0.3%</text>
+<rect x="595" y="92" width="218" height="40" rx="6" fill="#143036"/>
+<text x="704" y="120" text-anchor="middle" font-size="23" fill="#81e6d0" font-weight="600">+0.9%</text>
+<text x="29" y="165" text-anchor="start" font-size="21" fill="#edf5fc" font-weight="500">Chr 2</text>
+<rect x="145" y="138" width="218" height="40" rx="6" fill="#60472b"/>
+<text x="254" y="166" text-anchor="middle" font-size="23" fill="#f4c783" font-weight="600">−5.0%</text>
+<rect x="370" y="138" width="218" height="40" rx="6" fill="#312c25"/>
+<text x="479" y="166" text-anchor="middle" font-size="23" fill="#f4c783" font-weight="600">−0.5%</text>
+<rect x="595" y="138" width="218" height="40" rx="6" fill="#143036"/>
+<text x="704" y="166" text-anchor="middle" font-size="23" fill="#81e6d0" font-weight="600">+1.2%</text>
+<text x="29" y="211" text-anchor="start" font-size="21" fill="#edf5fc" font-weight="500">Chr 3</text>
+<rect x="145" y="184" width="218" height="40" rx="6" fill="#312c25"/>
+<text x="254" y="212" text-anchor="middle" font-size="23" fill="#f4c783" font-weight="600">−1.4%</text>
+<rect x="370" y="184" width="218" height="40" rx="6" fill="#1d504e"/>
+<text x="479" y="212" text-anchor="middle" font-size="23" fill="#81e6d0" font-weight="600">+3.7%</text>
+<rect x="595" y="184" width="218" height="40" rx="6" fill="#1d504e"/>
+<text x="704" y="212" text-anchor="middle" font-size="23" fill="#81e6d0" font-weight="600">+5.3%</text>
+<text x="29" y="257" text-anchor="start" font-size="21" fill="#edf5fc" font-weight="500">Chr 4</text>
+<rect x="145" y="230" width="218" height="40" rx="6" fill="#60472b"/>
+<text x="254" y="258" text-anchor="middle" font-size="23" fill="#f4c783" font-weight="600">−3.8%</text>
+<rect x="370" y="230" width="218" height="40" rx="6" fill="#143036"/>
+<text x="479" y="258" text-anchor="middle" font-size="23" fill="#81e6d0" font-weight="600">+1.1%</text>
+<rect x="595" y="230" width="218" height="40" rx="6" fill="#183f42"/>
+<text x="704" y="258" text-anchor="middle" font-size="23" fill="#81e6d0" font-weight="600">+2.9%</text>
+<text x="29" y="303" text-anchor="start" font-size="21" fill="#edf5fc" font-weight="500">Chr 5</text>
+<rect x="145" y="276" width="218" height="40" rx="6" fill="#60472b"/>
+<text x="254" y="304" text-anchor="middle" font-size="23" fill="#f4c783" font-weight="600">−3.7%</text>
+<rect x="370" y="276" width="218" height="40" rx="6" fill="#143036"/>
+<text x="479" y="304" text-anchor="middle" font-size="23" fill="#81e6d0" font-weight="600">+0.8%</text>
+<rect x="595" y="276" width="218" height="40" rx="6" fill="#183f42"/>
+<text x="704" y="304" text-anchor="middle" font-size="23" fill="#81e6d0" font-weight="600">+2.2%</text>
+</svg>

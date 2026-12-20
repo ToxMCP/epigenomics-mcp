@@ -3,16 +3,16 @@
     "id": "epigenomics-mcp@0.3.0",
     "name": "epigenomics-mcp",
     "version": "0.3.0",
-    "size": 796092,
-    "unpackedSize": 3881633,
-    "shasum": "c0a040cec32375144c26a11c4dbb737b9d3868fb",
-    "integrity": "sha512-lg77URfl+0uL0H3OEicWWTZvpxu5BlNRicDjNk/UxoouB1SCOmo0bR3W+qU+d78KeJRQoCvN537OeE1CGVR8Kw==",
+    "size": 797834,
+    "unpackedSize": 3887364,
+    "shasum": "f066da21910d0df085812cf3a808cf7162a86c7b",
+    "integrity": "sha512-qATn2mENCanI5q+Wo6CgPWJDPFZjXgd97kF17Oak+V7mls1B85m7Zqaur1QPOTLbuuH8Mr25jTZjB5PsxfPZhg==",
     "filename": "epigenomics-mcp-0.3.0.tgz",
     "files": [
       {
         "path": "CHANGELOG.md",
         "size": 9024,
-        "mode": 420
+        "mode": 384
       },
       {
         "path": "CITATION.cff",
@@ -31,7 +31,7 @@
       },
       {
         "path": "README.md",
-        "size": 19244,
+        "size": 20700,
         "mode": 420
       },
       {
@@ -992,22 +992,22 @@
       {
         "path": "dist/contracts/draft7.d.ts",
         "size": 456,
-        "mode": 420
+        "mode": 384
       },
       {
         "path": "dist/contracts/draft7.d.ts.map",
         "size": 322,
-        "mode": 420
+        "mode": 384
       },
       {
         "path": "dist/contracts/draft7.js",
         "size": 3452,
-        "mode": 420
+        "mode": 384
       },
       {
         "path": "dist/contracts/draft7.js.map",
         "size": 3419,
-        "mode": 420
+        "mode": 384
       },
       {
         "path": "dist/contracts/features.d.ts",
@@ -1032,22 +1032,22 @@
       {
         "path": "dist/contracts/formats.d.ts",
         "size": 567,
-        "mode": 420
+        "mode": 384
       },
       {
         "path": "dist/contracts/formats.d.ts.map",
         "size": 292,
-        "mode": 420
+        "mode": 384
       },
       {
         "path": "dist/contracts/formats.js",
         "size": 931,
-        "mode": 420
+        "mode": 384
       },
       {
         "path": "dist/contracts/formats.js.map",
         "size": 959,
-        "mode": 420
+        "mode": 384
       },
       {
         "path": "dist/contracts/index.d.ts",
@@ -2665,6 +2665,11 @@
         "mode": 420
       },
       {
+        "path": "docs/figures/peak-counts.svg",
+        "size": 4275,
+        "mode": 420
+      },
+      {
         "path": "docs/genome-build-and-coordinate-guide.md",
         "size": 5924,
         "mode": 420
@@ -2687,7 +2692,7 @@
       {
         "path": "docs/mcp-sdk2-migration.md",
         "size": 3572,
-        "mode": 420
+        "mode": 384
       },
       {
         "path": "docs/non_goals.md",
@@ -2842,47 +2847,47 @@
       {
         "path": "package.json",
         "size": 5953,
-        "mode": 420
+        "mode": 384
       },
       {
         "path": "pyproject.toml",
         "size": 3300,
-        "mode": 420
+        "mode": 384
       },
       {
         "path": "release-evidence/checksums.sha256",
         "size": 0,
-        "mode": 420
+        "mode": 384
       },
       {
         "path": "release-evidence/npm-pack-dry-run.json",
         "size": 3,
-        "mode": 420
+        "mode": 384
       },
       {
         "path": "release-evidence/ordered-trend-calibration.json",
         "size": 15114,
-        "mode": 420
+        "mode": 384
       },
       {
         "path": "release-evidence/release-evidence.json",
         "size": 3,
-        "mode": 420
+        "mode": 384
       },
       {
         "path": "release-evidence/release-gate.json",
         "size": 1187,
-        "mode": 420
+        "mode": 384
       },
       {
         "path": "release-evidence/release-gate.txt",
         "size": 735,
-        "mode": 420
+        "mode": 384
       },
       {
         "path": "release-evidence/scientific-invariants.json",
         "size": 66,
-        "mode": 420
+        "mode": 384
       },
       {
         "path": "schemas/archive/0.1.0/base-envelope.json",
@@ -3207,7 +3212,7 @@
       {
         "path": "uv.lock",
         "size": 535892,
-        "mode": 420
+        "mode": 384
       },
       {
         "path": "vendor/schema-spine/index.mjs",
@@ -3510,7 +3515,7 @@
         "mode": 420
       }
     ],
-    "entryCount": 700,
+    "entryCount": 701,
     "bundled": []
   }
 ]
