@@ -9,11 +9,11 @@
     "schemaVersion": "0.1.0",
     "policyVersion": "0.1.0"
   },
-  "generatedAt": "2026-12-20T17:53:50.367Z",
+  "generatedAt": "2026-12-20T18:04:59.333Z",
   "command": {
     "name": "npm run release:evidence",
-    "startedAt": "2026-12-20T17:53:43.609Z",
-    "finishedAt": "2026-12-20T17:53:50.367Z"
+    "startedAt": "2026-12-20T18:04:56.198Z",
+    "finishedAt": "2026-12-20T18:04:59.333Z"
   },
   "environment": {
     "nodeVersion": "v22.23.4",
@@ -23,7 +23,7 @@
   },
   "git": {
     "available": true,
-    "commit": "e6a9e4597ff6d59305d02694ab670ac2677e2980",
+    "commit": "01fa9d45122780c33acdd3642c56e2d47bc22d93",
     "dirty": false
   },
   "releaseGate": {
@@ -52,7 +52,7 @@
       {
         "name": "qualification_performance",
         "passed": true,
-        "details": "10000 real qualifications in 0.126s; 41.6 MiB RSS increase"
+        "details": "10000 real qualifications in 0.070s; 42.7 MiB RSS increase"
       },
       {
         "name": "ordered_trend_calibration",
@@ -76,16 +76,16 @@
       "id": "epigenomics-mcp@0.3.0",
       "name": "epigenomics-mcp",
       "version": "0.3.0",
-      "size": 796092,
-      "unpackedSize": 3881633,
-      "shasum": "c0a040cec32375144c26a11c4dbb737b9d3868fb",
-      "integrity": "sha512-lg77URfl+0uL0H3OEicWWTZvpxu5BlNRicDjNk/UxoouB1SCOmo0bR3W+qU+d78KeJRQoCvN537OeE1CGVR8Kw==",
+      "size": 797834,
+      "unpackedSize": 3887364,
+      "shasum": "f066da21910d0df085812cf3a808cf7162a86c7b",
+      "integrity": "sha512-qATn2mENCanI5q+Wo6CgPWJDPFZjXgd97kF17Oak+V7mls1B85m7Zqaur1QPOTLbuuH8Mr25jTZjB5PsxfPZhg==",
       "filename": "epigenomics-mcp-0.3.0.tgz",
       "files": [
         {
           "path": "CHANGELOG.md",
           "size": 9024,
-          "mode": 420
+          "mode": 384
         },
         {
           "path": "CITATION.cff",
@@ -104,7 +104,7 @@
         },
         {
           "path": "README.md",
-          "size": 19244,
+          "size": 20700,
           "mode": 420
         },
         {
@@ -1065,22 +1065,22 @@
         {
           "path": "dist/contracts/draft7.d.ts",
           "size": 456,
-          "mode": 420
+          "mode": 384
         },
         {
           "path": "dist/contracts/draft7.d.ts.map",
           "size": 322,
-          "mode": 420
+          "mode": 384
         },
         {
           "path": "dist/contracts/draft7.js",
           "size": 3452,
-          "mode": 420
+          "mode": 384
         },
         {
           "path": "dist/contracts/draft7.js.map",
           "size": 3419,
-          "mode": 420
+          "mode": 384
         },
         {
           "path": "dist/contracts/features.d.ts",
@@ -1105,22 +1105,22 @@
         {
           "path": "dist/contracts/formats.d.ts",
           "size": 567,
-          "mode": 420
+          "mode": 384
         },
         {
           "path": "dist/contracts/formats.d.ts.map",
           "size": 292,
-          "mode": 420
+          "mode": 384
         },
         {
           "path": "dist/contracts/formats.js",
           "size": 931,
-          "mode": 420
+          "mode": 384
         },
         {
           "path": "dist/contracts/formats.js.map",
           "size": 959,
-          "mode": 420
+          "mode": 384
         },
         {
           "path": "dist/contracts/index.d.ts",
@@ -2738,6 +2738,11 @@
           "mode": 420
         },
         {
+          "path": "docs/figures/peak-counts.svg",
+          "size": 4275,
+          "mode": 420
+        },
+        {
           "path": "docs/genome-build-and-coordinate-guide.md",
           "size": 5924,
           "mode": 420
@@ -2760,7 +2765,7 @@
         {
           "path": "docs/mcp-sdk2-migration.md",
           "size": 3572,
-          "mode": 420
+          "mode": 384
         },
         {
           "path": "docs/non_goals.md",
@@ -2915,47 +2920,47 @@
         {
           "path": "package.json",
           "size": 5953,
-          "mode": 420
+          "mode": 384
         },
         {
           "path": "pyproject.toml",
           "size": 3300,
-          "mode": 420
+          "mode": 384
         },
         {
           "path": "release-evidence/checksums.sha256",
           "size": 0,
-          "mode": 420
+          "mode": 384
         },
         {
           "path": "release-evidence/npm-pack-dry-run.json",
           "size": 3,
-          "mode": 420
+          "mode": 384
         },
         {
           "path": "release-evidence/ordered-trend-calibration.json",
           "size": 15114,
-          "mode": 420
+          "mode": 384
         },
         {
           "path": "release-evidence/release-evidence.json",
           "size": 3,
-          "mode": 420
+          "mode": 384
         },
         {
           "path": "release-evidence/release-gate.json",
           "size": 1187,
-          "mode": 420
+          "mode": 384
         },
         {
           "path": "release-evidence/release-gate.txt",
           "size": 735,
-          "mode": 420
+          "mode": 384
         },
         {
           "path": "release-evidence/scientific-invariants.json",
           "size": 66,
-          "mode": 420
+          "mode": 384
         },
         {
           "path": "schemas/archive/0.1.0/base-envelope.json",
@@ -3280,7 +3285,7 @@
         {
           "path": "uv.lock",
           "size": 535892,
-          "mode": 420
+          "mode": 384
         },
         {
           "path": "vendor/schema-spine/index.mjs",
@@ -3583,7 +3588,7 @@
           "mode": 420
         }
       ],
-      "entryCount": 700,
+      "entryCount": 701,
       "bundled": []
     }
   ],
@@ -4350,8 +4355,8 @@
     },
     {
       "path": "release-evidence/npm-pack-dry-run.json",
-      "sha256": "c74700eda2881689cca0dea986a66a5f7c26d71c4ce2e0561e4dd09d510e519b",
-      "bytes": 86630
+      "sha256": "ce98ac4af0381961d530a8ea3dbe1183644cb3097063ec42db7083ee5e997c96",
+      "bytes": 86737
     },
     {
       "path": "release-evidence/ordered-trend-calibration.json",
@@ -4360,12 +4365,12 @@
     },
     {
       "path": "release-evidence/release-gate.json",
-      "sha256": "3139ceb5dc8a580fd592e3cc4ec84dc715f5bd84168cb18375c1e311bd55234a",
+      "sha256": "bb6af4e51d27dbac1ea1cb4971c2ac32a95ef82319c55c03410f0da20aec858d",
       "bytes": 1187
     },
     {
       "path": "release-evidence/release-gate.txt",
-      "sha256": "7d3e1051ab37d309ffcb97cbc09a66b7d9da0c52f11224190bb214d23a57f29a",
+      "sha256": "2d27aef1289ad2eb456a43883d1b6e14c00ab5bc46b18972b8c8c7bfdf083f70",
       "bytes": 735
     },
     {
