@@ -9,21 +9,21 @@
     "schemaVersion": "0.1.0",
     "policyVersion": "0.1.0"
   },
-  "generatedAt": "2026-10-03T08:02:58.461Z",
+  "generatedAt": "2026-12-20T17:28:30.809Z",
   "command": {
     "name": "npm run release:evidence",
-    "startedAt": "2026-10-03T08:02:55.280Z",
-    "finishedAt": "2026-10-03T08:02:58.461Z"
+    "startedAt": "2026-12-20T17:28:27.107Z",
+    "finishedAt": "2026-12-20T17:28:30.809Z"
   },
   "environment": {
-    "nodeVersion": "v22.23.0",
-    "npmVersion": "10.9.8",
+    "nodeVersion": "v22.23.4",
+    "npmVersion": "10.9.9",
     "platform": "darwin",
     "arch": "arm64"
   },
   "git": {
     "available": true,
-    "commit": "f4dbbc6d16892bcd3c1f372ed785c423d3bd2bc6",
+    "commit": "685fc2ed34093b94a0857cbedaeafd59f2da3b72",
     "dirty": false
   },
   "releaseGate": {
@@ -52,7 +52,7 @@
       {
         "name": "qualification_performance",
         "passed": true,
-        "details": "10000 real qualifications in 0.092s; 64.6 MiB RSS increase"
+        "details": "10000 real qualifications in 0.090s; 70.3 MiB RSS increase"
       },
       {
         "name": "ordered_trend_calibration",
@@ -76,10 +76,10 @@
       "id": "epigenomics-mcp@0.3.0",
       "name": "epigenomics-mcp",
       "version": "0.3.0",
-      "size": 828924,
-      "unpackedSize": 4727246,
-      "shasum": "d7a9391617dd864518a0544b33cbcca906c1f74a",
-      "integrity": "sha512-T7/CNL0XcP9W4HWuiMiGkk48vY+DGTVdrOa8Ibp3rbpW3xvpgGzvpm59mCUjXhAyhHEajtn+wYwlKSI+oVkBFQ==",
+      "size": 830536,
+      "unpackedSize": 4732977,
+      "shasum": "6201b0d255637f0c66814e32e14412b969db0376",
+      "integrity": "sha512-IptA3bsinEG5J5YNxdRb2P2qbvEwVur+gslmr9Ysc29rWl2E+6JtFCzDk+mOuOM4NQkMsMJBn7qARfT6PPV+BQ==",
       "filename": "epigenomics-mcp-0.3.0.tgz",
       "files": [
         {
@@ -104,7 +104,7 @@
         },
         {
           "path": "README.md",
-          "size": 19244,
+          "size": 20700,
           "mode": 420
         },
         {
@@ -2698,6 +2698,11 @@
           "mode": 420
         },
         {
+          "path": "docs/figures/peak-counts.svg",
+          "size": 4275,
+          "mode": 420
+        },
+        {
           "path": "docs/genome-build-and-coordinate-guide.md",
           "size": 5924,
           "mode": 420
@@ -3543,7 +3548,7 @@
           "mode": 420
         }
       ],
-      "entryCount": 692,
+      "entryCount": 693,
       "bundled": []
     }
   ],
@@ -4310,8 +4315,8 @@
     },
     {
       "path": "release-evidence/npm-pack-dry-run.json",
-      "sha256": "684b34b34d8601c0ca4d9158dbf60118d27a2ac53deedadc9f35f7fd6e60eaaa",
-      "bytes": 85803
+      "sha256": "c74cd99e8052494a36e187fd10c55e84126e5f4342605b96a3498cac49ad6da8",
+      "bytes": 85910
     },
     {
       "path": "release-evidence/ordered-trend-calibration.json",
@@ -4320,12 +4325,12 @@
     },
     {
       "path": "release-evidence/release-gate.json",
-      "sha256": "dcd6f428a83a7e10e60c981bfdf1484a1938c87d45c30b54eb0c68fa748a19a7",
+      "sha256": "221cf49139664a82dd1d7dc543d6101b37e3c2a2d561f9128eb5709e3c12b7c8",
       "bytes": 1187
     },
     {
       "path": "release-evidence/release-gate.txt",
-      "sha256": "4040fef6ec9953eb0883a57ab38f39434159cc6b309fc2bf76ac574562071d87",
+      "sha256": "d11708b89bd1bcd9fd1576aa5b4a3f89d8684b40744a6ed42aa3c54e8a2be22e",
       "bytes": 735
     },
     {

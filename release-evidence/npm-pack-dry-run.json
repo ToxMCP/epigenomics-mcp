@@ -3,10 +3,10 @@
     "id": "epigenomics-mcp@0.3.0",
     "name": "epigenomics-mcp",
     "version": "0.3.0",
-    "size": 828924,
-    "unpackedSize": 4727246,
-    "shasum": "d7a9391617dd864518a0544b33cbcca906c1f74a",
-    "integrity": "sha512-T7/CNL0XcP9W4HWuiMiGkk48vY+DGTVdrOa8Ibp3rbpW3xvpgGzvpm59mCUjXhAyhHEajtn+wYwlKSI+oVkBFQ==",
+    "size": 830536,
+    "unpackedSize": 4732977,
+    "shasum": "6201b0d255637f0c66814e32e14412b969db0376",
+    "integrity": "sha512-IptA3bsinEG5J5YNxdRb2P2qbvEwVur+gslmr9Ysc29rWl2E+6JtFCzDk+mOuOM4NQkMsMJBn7qARfT6PPV+BQ==",
     "filename": "epigenomics-mcp-0.3.0.tgz",
     "files": [
       {
@@ -31,7 +31,7 @@
       },
       {
         "path": "README.md",
-        "size": 19244,
+        "size": 20700,
         "mode": 420
       },
       {
@@ -2625,6 +2625,11 @@
         "mode": 420
       },
       {
+        "path": "docs/figures/peak-counts.svg",
+        "size": 4275,
+        "mode": 420
+      },
+      {
         "path": "docs/genome-build-and-coordinate-guide.md",
         "size": 5924,
         "mode": 420
@@ -3470,7 +3475,7 @@
         "mode": 420
       }
     ],
-    "entryCount": 692,
+    "entryCount": 693,
     "bundled": []
   }
 ]
