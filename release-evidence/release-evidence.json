@@ -3,27 +3,27 @@
   "schemaVersion": "0.1.0",
   "package": {
     "name": "epigenomics-mcp",
-    "version": "0.3.0"
+    "version": "0.3.1"
   },
   "config": {
     "schemaVersion": "0.1.0",
     "policyVersion": "0.1.0"
   },
-  "generatedAt": "2026-12-20T18:04:59.333Z",
+  "generatedAt": "2026-12-24T07:49:52.535Z",
   "command": {
     "name": "npm run release:evidence",
-    "startedAt": "2026-12-20T18:04:56.198Z",
-    "finishedAt": "2026-12-20T18:04:59.333Z"
+    "startedAt": "2026-12-24T07:49:48.468Z",
+    "finishedAt": "2026-12-24T07:49:52.535Z"
   },
   "environment": {
-    "nodeVersion": "v22.23.4",
+    "nodeVersion": "v22.24.0",
     "npmVersion": "10.9.9",
-    "platform": "darwin",
-    "arch": "arm64"
+    "platform": "linux",
+    "arch": "x64"
   },
   "git": {
     "available": true,
-    "commit": "01fa9d45122780c33acdd3642c56e2d47bc22d93",
+    "commit": "1cb49639c1a0961efdd13eaf8a7d1672b944f7e8",
     "dirty": false
   },
   "releaseGate": {
@@ -52,7 +52,7 @@
       {
         "name": "qualification_performance",
         "passed": true,
-        "details": "10000 real qualifications in 0.070s; 42.7 MiB RSS increase"
+        "details": "10000 real qualifications in 0.182s; 34.4 MiB RSS increase"
       },
       {
         "name": "ordered_trend_calibration",
@@ -73,23 +73,23 @@
   },
   "npmPackDryRun": [
     {
-      "id": "epigenomics-mcp@0.3.0",
+      "id": "epigenomics-mcp@0.3.1",
       "name": "epigenomics-mcp",
-      "version": "0.3.0",
-      "size": 797834,
-      "unpackedSize": 3887364,
-      "shasum": "f066da21910d0df085812cf3a808cf7162a86c7b",
-      "integrity": "sha512-qATn2mENCanI5q+Wo6CgPWJDPFZjXgd97kF17Oak+V7mls1B85m7Zqaur1QPOTLbuuH8Mr25jTZjB5PsxfPZhg==",
-      "filename": "epigenomics-mcp-0.3.0.tgz",
+      "version": "0.3.1",
+      "size": 788658,
+      "unpackedSize": 3887629,
+      "shasum": "64f07d9a3476d8a49b582acb9750ac02b52e1da7",
+      "integrity": "sha512-++1NhGOOKpY+BIvf9Xn6lkNF3j+ZmyosFpFLGhOHcME+u0zk1W6Tb/wnmeUacDRsA41rpDBk99azhIQdBko7jw==",
+      "filename": "epigenomics-mcp-0.3.1.tgz",
       "files": [
         {
           "path": "CHANGELOG.md",
-          "size": 9024,
-          "mode": 384
+          "size": 9174,
+          "mode": 420
         },
         {
           "path": "CITATION.cff",
-          "size": 373,
+          "size": 399,
           "mode": 420
         },
         {
@@ -104,7 +104,7 @@
         },
         {
           "path": "README.md",
-          "size": 20700,
+          "size": 20789,
           "mode": 420
         },
         {
@@ -1065,22 +1065,22 @@
         {
           "path": "dist/contracts/draft7.d.ts",
           "size": 456,
-          "mode": 384
+          "mode": 420
         },
         {
           "path": "dist/contracts/draft7.d.ts.map",
           "size": 322,
-          "mode": 384
+          "mode": 420
         },
         {
           "path": "dist/contracts/draft7.js",
           "size": 3452,
-          "mode": 384
+          "mode": 420
         },
         {
           "path": "dist/contracts/draft7.js.map",
           "size": 3419,
-          "mode": 384
+          "mode": 420
         },
         {
           "path": "dist/contracts/features.d.ts",
@@ -1105,22 +1105,22 @@
         {
           "path": "dist/contracts/formats.d.ts",
           "size": 567,
-          "mode": 384
+          "mode": 420
         },
         {
           "path": "dist/contracts/formats.d.ts.map",
           "size": 292,
-          "mode": 384
+          "mode": 420
         },
         {
           "path": "dist/contracts/formats.js",
           "size": 931,
-          "mode": 384
+          "mode": 420
         },
         {
           "path": "dist/contracts/formats.js.map",
           "size": 959,
-          "mode": 384
+          "mode": 420
         },
         {
           "path": "dist/contracts/index.d.ts",
@@ -2765,7 +2765,7 @@
         {
           "path": "docs/mcp-sdk2-migration.md",
           "size": 3572,
-          "mode": 384
+          "mode": 420
         },
         {
           "path": "docs/non_goals.md",
@@ -2920,47 +2920,47 @@
         {
           "path": "package.json",
           "size": 5953,
-          "mode": 384
+          "mode": 420
         },
         {
           "path": "pyproject.toml",
           "size": 3300,
-          "mode": 384
+          "mode": 420
         },
         {
           "path": "release-evidence/checksums.sha256",
           "size": 0,
-          "mode": 384
+          "mode": 420
         },
         {
           "path": "release-evidence/npm-pack-dry-run.json",
           "size": 3,
-          "mode": 384
+          "mode": 420
         },
         {
           "path": "release-evidence/ordered-trend-calibration.json",
           "size": 15114,
-          "mode": 384
+          "mode": 420
         },
         {
           "path": "release-evidence/release-evidence.json",
           "size": 3,
-          "mode": 384
+          "mode": 420
         },
         {
           "path": "release-evidence/release-gate.json",
           "size": 1187,
-          "mode": 384
+          "mode": 420
         },
         {
           "path": "release-evidence/release-gate.txt",
           "size": 735,
-          "mode": 384
+          "mode": 420
         },
         {
           "path": "release-evidence/scientific-invariants.json",
           "size": 66,
-          "mode": 384
+          "mode": 420
         },
         {
           "path": "schemas/archive/0.1.0/base-envelope.json",
@@ -3285,7 +3285,7 @@
         {
           "path": "uv.lock",
           "size": 535892,
-          "mode": 384
+          "mode": 420
         },
         {
           "path": "vendor/schema-spine/index.mjs",
@@ -3595,8 +3595,8 @@
   "artifactChecksums": [
     {
       "path": "CITATION.cff",
-      "sha256": "1c3326b1bad13739b18ee0ed9a399580d04b1a9679acd337a4552ecdb9fcdc9c",
-      "bytes": 373
+      "sha256": "f5948886e045085fa68740d2230aae2ee7b9d2109325b554bfedb03c3abf449a",
+      "bytes": 399
     },
     {
       "path": "SECURITY.md",
@@ -4350,12 +4350,12 @@
     },
     {
       "path": "pyproject.toml",
-      "sha256": "64a1b56138ef96868bcac737799689aea92239482f443222bec98320e9845f60",
+      "sha256": "c9709e5c080b189e6ddb92b9cd9f1d7c6ce84f2134d06e7470e52a6060c2d0e4",
       "bytes": 3300
     },
     {
       "path": "release-evidence/npm-pack-dry-run.json",
-      "sha256": "ce98ac4af0381961d530a8ea3dbe1183644cb3097063ec42db7083ee5e997c96",
+      "sha256": "0c6dc3a373f8d841039bd268bcae747c1d04081a505f8129ab27d5c51504c577",
       "bytes": 86737
     },
     {
@@ -4365,12 +4365,12 @@
     },
     {
       "path": "release-evidence/release-gate.json",
-      "sha256": "bb6af4e51d27dbac1ea1cb4971c2ac32a95ef82319c55c03410f0da20aec858d",
+      "sha256": "104abf9dfe9996809c0e6afe9a6ad2b4b270a1197bb5e322ef8b1a32830829f0",
       "bytes": 1187
     },
     {
       "path": "release-evidence/release-gate.txt",
-      "sha256": "2d27aef1289ad2eb456a43883d1b6e14c00ab5bc46b18972b8c8c7bfdf083f70",
+      "sha256": "ba0fda6bf0fdcba3157b9270e63f7c8c3c171285d4e81d6d3c76cd7f053c606a",
       "bytes": 735
     },
     {
@@ -4580,12 +4580,12 @@
     },
     {
       "path": "toxmcp.manifest.yaml",
-      "sha256": "5cf9787fd64c36fcc4614263c2dc390653c3fa6afc39dccd83783fafda7987c8",
+      "sha256": "23f09a873a542c953821f99574c928861530fe428dbcfd50a2ef2d49d509edd7",
       "bytes": 6506
     },
     {
       "path": "uv.lock",
-      "sha256": "dda21194e97da4b8dcc5788f282d0b9161d67303faf62355fcfe639a6f22fb70",
+      "sha256": "2c569bcc2ef27ede0e3123d937d8cde674762e5ac519b0493bd991f98af9fd99",
       "bytes": 535892
     },
     {

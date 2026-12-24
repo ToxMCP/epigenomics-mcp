@@ -1,22 +1,22 @@
 [
   {
-    "id": "epigenomics-mcp@0.3.0",
+    "id": "epigenomics-mcp@0.3.1",
     "name": "epigenomics-mcp",
-    "version": "0.3.0",
-    "size": 797834,
-    "unpackedSize": 3887364,
-    "shasum": "f066da21910d0df085812cf3a808cf7162a86c7b",
-    "integrity": "sha512-qATn2mENCanI5q+Wo6CgPWJDPFZjXgd97kF17Oak+V7mls1B85m7Zqaur1QPOTLbuuH8Mr25jTZjB5PsxfPZhg==",
-    "filename": "epigenomics-mcp-0.3.0.tgz",
+    "version": "0.3.1",
+    "size": 788658,
+    "unpackedSize": 3887629,
+    "shasum": "64f07d9a3476d8a49b582acb9750ac02b52e1da7",
+    "integrity": "sha512-++1NhGOOKpY+BIvf9Xn6lkNF3j+ZmyosFpFLGhOHcME+u0zk1W6Tb/wnmeUacDRsA41rpDBk99azhIQdBko7jw==",
+    "filename": "epigenomics-mcp-0.3.1.tgz",
     "files": [
       {
         "path": "CHANGELOG.md",
-        "size": 9024,
-        "mode": 384
+        "size": 9174,
+        "mode": 420
       },
       {
         "path": "CITATION.cff",
-        "size": 373,
+        "size": 399,
         "mode": 420
       },
       {
@@ -31,7 +31,7 @@
       },
       {
         "path": "README.md",
-        "size": 20700,
+        "size": 20789,
         "mode": 420
       },
       {
@@ -992,22 +992,22 @@
       {
         "path": "dist/contracts/draft7.d.ts",
         "size": 456,
-        "mode": 384
+        "mode": 420
       },
       {
         "path": "dist/contracts/draft7.d.ts.map",
         "size": 322,
-        "mode": 384
+        "mode": 420
       },
       {
         "path": "dist/contracts/draft7.js",
         "size": 3452,
-        "mode": 384
+        "mode": 420
       },
       {
         "path": "dist/contracts/draft7.js.map",
         "size": 3419,
-        "mode": 384
+        "mode": 420
       },
       {
         "path": "dist/contracts/features.d.ts",
@@ -1032,22 +1032,22 @@
       {
         "path": "dist/contracts/formats.d.ts",
         "size": 567,
-        "mode": 384
+        "mode": 420
       },
       {
         "path": "dist/contracts/formats.d.ts.map",
         "size": 292,
-        "mode": 384
+        "mode": 420
       },
       {
         "path": "dist/contracts/formats.js",
         "size": 931,
-        "mode": 384
+        "mode": 420
       },
       {
         "path": "dist/contracts/formats.js.map",
         "size": 959,
-        "mode": 384
+        "mode": 420
       },
       {
         "path": "dist/contracts/index.d.ts",
@@ -2692,7 +2692,7 @@
       {
         "path": "docs/mcp-sdk2-migration.md",
         "size": 3572,
-        "mode": 384
+        "mode": 420
       },
       {
         "path": "docs/non_goals.md",
@@ -2847,47 +2847,47 @@
       {
         "path": "package.json",
         "size": 5953,
-        "mode": 384
+        "mode": 420
       },
       {
         "path": "pyproject.toml",
         "size": 3300,
-        "mode": 384
+        "mode": 420
       },
       {
         "path": "release-evidence/checksums.sha256",
         "size": 0,
-        "mode": 384
+        "mode": 420
       },
       {
         "path": "release-evidence/npm-pack-dry-run.json",
         "size": 3,
-        "mode": 384
+        "mode": 420
       },
       {
         "path": "release-evidence/ordered-trend-calibration.json",
         "size": 15114,
-        "mode": 384
+        "mode": 420
       },
       {
         "path": "release-evidence/release-evidence.json",
         "size": 3,
-        "mode": 384
+        "mode": 420
       },
       {
         "path": "release-evidence/release-gate.json",
         "size": 1187,
-        "mode": 384
+        "mode": 420
       },
       {
         "path": "release-evidence/release-gate.txt",
         "size": 735,
-        "mode": 384
+        "mode": 420
       },
       {
         "path": "release-evidence/scientific-invariants.json",
         "size": 66,
-        "mode": 384
+        "mode": 420
       },
       {
         "path": "schemas/archive/0.1.0/base-envelope.json",
@@ -3212,7 +3212,7 @@
       {
         "path": "uv.lock",
         "size": 535892,
-        "mode": 384
+        "mode": 420
       },
       {
         "path": "vendor/schema-spine/index.mjs",
