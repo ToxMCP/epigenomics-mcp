@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "If you use Epigenomics MCP, please cite this software."
 title: "Epigenomics MCP"
 type: software
-version: 0.3.0
+version: 0.3.1
+date-released: 2026-12-24
 authors:
   - family-names: "Epigenomics MCP maintainers"
 repository-code: "https://github.com/ToxMCP/epigenomics-mcp"

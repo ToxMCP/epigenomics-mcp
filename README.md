@@ -105,7 +105,8 @@ The released surface is intentionally bounded:
 
 ## SDK2 compatibility
 
-[Version 0.3.0](https://github.com/ToxMCP/epigenomics-mcp/releases/tag/v0.3.0) supports MCP 2026-07-28 and older clients over stdio and HTTP.
+[Version 0.3.0](https://github.com/ToxMCP/epigenomics-mcp/releases/tag/v0.3.0) added support for MCP 2026-07-28 alongside older clients over stdio and HTTP.
+Version 0.3.1 updates the SDK and Zod and resolves dependency advisories.
 The 17 tools, 16 audit resources,
 scientific schemas and qualification rules remain unchanged. See the
 [migration guide](docs/mcp-sdk2-migration.md) for compatibility checks and
@@ -113,7 +114,7 @@ operator settings.
 
 ## Release gates
 
-Version `0.3.0` uses the following checks for processed epigenomic evidence.
+Version `0.3.1` uses the following checks for processed epigenomic evidence.
 
 - `npm run lint` and `npm test` cover source quality and behavior
 - `npm run smoke:mcp` exercises both transports through the official MCP client
@@ -288,7 +289,7 @@ Public audit verification should check both local commands and GitHub evidence:
 |--------|-------------------|---------------------------|
 | `Epigenomics MCP` | Processed epigenomic evidence qualification and handoff | This repo |
 | `Bioactivity-PoD MCP` | Point-of-departure and dose-response modelling | Downstream handoff consumer |
-| `Evidence Ingestion Study Registry MCP` | Evidence intake, provenance, and study packaging | Planned upstream integration; no active connector is claimed in `0.3.0` |
+| `Evidence Ingestion Study Registry MCP` | Evidence intake, provenance, and study packaging | Planned upstream integration; no active connector is claimed in `0.3.1` |
 | `Annotation/Ontology MCP` | Identifier, ontology, and mapping context | Planned enrichment integration; local mapping contracts are active |
 | `ToxMCP Hub` | Suite control plane and contract index | Suite-level orchestration context |
 
@@ -376,7 +377,7 @@ Remote HTTP binding is deliberately explicit. Set a non-loopback
 
 ## Version and compatibility
 
-- Package version: `0.3.0`
+- Package version: `0.3.1`
 - Schema version: `0.1.0`
 - Policy version: `0.1.0`
 - Node.js: `>=22` (Node.js 24 LTS recommended)
